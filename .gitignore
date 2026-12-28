@@ -1,0 +1,15 @@
+scripts/node_modules/
+
+# Local Eunora service configuration
+/Eunora/Resources/service.json
+/Configuration/Eunora-Info.plist
+
+# Xcode user settings and generated build products
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult/
+
+# macOS metadata
+.DS_Store

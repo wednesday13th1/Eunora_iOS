@@ -1,0 +1,35 @@
+{
+  "intro": "If someone you love might be struggling with food, you are not alone, and you did not cause this. You do not need the perfect words. Showing up calmly matters more.",
+  "blocks": [
+    {
+      "title": "What can help",
+      "items": [
+        "Pick a calm, private moment and say what you have noticed, kindly and without blame. \"I have noticed you seem stressed around meals, and I care about you.\"",
+        "Listen more than you talk. You do not need to fix it or win an argument.",
+        "Tell them you are on their side and that asking for help is brave.",
+        "Offer to help them find a doctor, school counselor or helpline, and offer to go along.",
+        "Keep meals and family time as normal and low pressure as you can.",
+        "Look after yourself too. Supporting someone is tiring, and you can ask for help as well."
+      ]
+    },
+    {
+      "title": "What usually does not help",
+      "items": [
+        "Commenting on their weight, body, shape or how much they eat, even as a compliment.",
+        "Forcing, bargaining with or watching every bite. It tends to increase fear and secrecy.",
+        "Blaming yourself, them or anyone else.",
+        "Waiting until they look \"sick enough\". Early help works best.",
+        "Promising to keep it a secret if their health or safety is at risk."
+      ]
+    },
+    {
+      "title": "When to get help right away",
+      "items": [
+        "They faint, have chest pain, a very slow or irregular heartbeat, or cannot keep anything down: call your local emergency number.",
+        "They talk about wanting to die or hurting themselves: stay with them and use the Get Help Now tab for crisis lines.",
+        "Otherwise, book a doctor visit soon. A doctor can check their health and point to specialist eating-disorder care."
+      ]
+    }
+  ],
+  "footer": "Eating-disorder charities have guides and parent communities, such as F.E.A.S.T. (feast-ed.org) and Beat in the UK (beateatingdisorders.org.uk). This page is general information, not medical advice, and does not replace a professional."
+}

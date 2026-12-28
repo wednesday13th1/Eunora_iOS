@@ -1,0 +1,558 @@
+{
+  "categories": [
+    {
+      "id": "anchor",
+      "label": "Anchor Points",
+      "detail": "Ground yourself in the present.",
+      "asset": "Anchor",
+      "quests": [
+        {
+          "id": "a1",
+          "text": "Write 3 things your body did for you today",
+          "xp": 20
+        },
+        {
+          "id": "a2",
+          "text": "Take 5 slow, deep breaths with your eyes closed",
+          "xp": 10
+        },
+        {
+          "id": "a3",
+          "text": "Name one emotion you're feeling right now, without judgment",
+          "xp": 15
+        },
+        {
+          "id": "a4",
+          "text": "Try the 5-4-3-2-1 trick: notice 5 things you see, 4 you can touch, 3 you hear",
+          "xp": 15
+        },
+        {
+          "id": "a5",
+          "text": "Write down one thing you're proud of from this week",
+          "xp": 15
+        },
+        {
+          "id": "a6",
+          "text": "Say one kind thing to yourself, out loud or in your head",
+          "xp": 15
+        },
+        {
+          "id": "a7",
+          "text": "Put a hand on your heart and breathe slowly for one minute",
+          "xp": 10
+        },
+        {
+          "id": "a8",
+          "text": "Write down one thing you're grateful for today",
+          "xp": 10
+        },
+        {
+          "id": "a9",
+          "text": "Journal for five minutes about anything on your mind",
+          "xp": 20
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "label": "Wave Riders",
+      "detail": "Ride the energy of being alive.",
+      "asset": "Wave",
+      "quests": [
+        {
+          "id": "w1",
+          "text": "Move your body for 10 minutes: walk, stretch, dance",
+          "xp": 25
+        },
+        {
+          "id": "w2",
+          "text": "Go outside and feel fresh air on your face",
+          "xp": 15
+        },
+        {
+          "id": "w3",
+          "text": "Listen to a song that lifts your spirits",
+          "xp": 10
+        },
+        {
+          "id": "w4",
+          "text": "Stretch gently for a few minutes, just because it feels good",
+          "xp": 15
+        },
+        {
+          "id": "w5",
+          "text": "Dance to one song in your room like nobody is watching",
+          "xp": 15
+        },
+        {
+          "id": "w6",
+          "text": "Do something creative: draw, doodle, write, or make something",
+          "xp": 20
+        },
+        {
+          "id": "w7",
+          "text": "Spend a few minutes with a pet, a plant, or somewhere green",
+          "xp": 15
+        },
+        {
+          "id": "w8",
+          "text": "Take a slow walk with no goal, just to notice what is around you",
+          "xp": 20
+        },
+        {
+          "id": "w9",
+          "text": "Rest on purpose: lie down for ten minutes with your phone away",
+          "xp": 15
+        }
+      ]
+    },
+    {
+      "id": "crew",
+      "label": "Crew Connection",
+      "detail": "No sailor sails alone.",
+      "asset": "chatbubble",
+      "quests": [
+        {
+          "id": "c1",
+          "text": "Send one kind or honest message to someone you trust",
+          "xp": 20
+        },
+        {
+          "id": "c2",
+          "text": "Read a survivor letter from the message bottles",
+          "xp": 15
+        },
+        {
+          "id": "c3",
+          "text": "Post a message in the ship's crew chat",
+          "xp": 15
+        },
+        {
+          "id": "c4",
+          "text": "Tell someone you trust one real thing about your day",
+          "xp": 20
+        },
+        {
+          "id": "c5",
+          "text": "Message a friend just to say hi",
+          "xp": 15
+        },
+        {
+          "id": "c6",
+          "text": "Ask someone how they are really doing, and listen to the answer",
+          "xp": 20
+        },
+        {
+          "id": "c7",
+          "text": "Thank someone for something, big or small",
+          "xp": 20
+        },
+        {
+          "id": "c8",
+          "text": "Spend ten minutes with someone who makes you feel safe",
+          "xp": 20
+        },
+        {
+          "id": "c9",
+          "text": "Write a letter in a bottle for someone who is struggling",
+          "xp": 25
+        }
+      ]
+    },
+    {
+      "id": "nourish",
+      "label": "Nourishment Quest",
+      "detail": "Gentle fuel for your voyage.",
+      "asset": "Leaf",
+      "quests": [
+        {
+          "id": "n1",
+          "text": "Have one full meal sitting down without distractions",
+          "xp": 30
+        },
+        {
+          "id": "n2",
+          "text": "Have a drink you enjoy and notice how it feels",
+          "xp": 15
+        },
+        {
+          "id": "n3",
+          "text": "Try something new to eat. Even one small bite counts",
+          "xp": 25
+        },
+        {
+          "id": "n4",
+          "text": "Eat a snack you enjoy, and let yourself enjoy it",
+          "xp": 20
+        },
+        {
+          "id": "n5",
+          "text": "Have something to eat within a couple of hours of waking up",
+          "xp": 25
+        },
+        {
+          "id": "n6",
+          "text": "Notice one thing you like about a food: its taste, smell or texture",
+          "xp": 15
+        },
+        {
+          "id": "n7",
+          "text": "Share a meal or snack with someone you feel safe around",
+          "xp": 30
+        },
+        {
+          "id": "n8",
+          "text": "Have a warm drink and enjoy it slowly",
+          "xp": 10
+        },
+        {
+          "id": "n9",
+          "text": "Think of a food you are looking forward to this week",
+          "xp": 15
+        }
+      ]
+    },
+    {
+      "id": "harbor",
+      "label": "Calm Harbor",
+      "detail": "A safe place to rest and soften.",
+      "asset": "Lantern",
+      "quests": [
+        {
+          "id": "h1",
+          "text": "Take a warm shower or wash your face slowly, and notice how it feels",
+          "xp": 15
+        },
+        {
+          "id": "h2",
+          "text": "Put your phone away for a few minutes and do one calm thing",
+          "xp": 15
+        },
+        {
+          "id": "h3",
+          "text": "Get into something cozy and rest, with no goals for the next few minutes",
+          "xp": 10
+        },
+        {
+          "id": "h4",
+          "text": "Listen to calming sounds or music with your eyes closed",
+          "xp": 10
+        },
+        {
+          "id": "h5",
+          "text": "Tidy one small corner of your space and enjoy how it feels",
+          "xp": 15
+        },
+        {
+          "id": "h6",
+          "text": "Write down one worry, then set it aside until tomorrow",
+          "xp": 20
+        },
+        {
+          "id": "h7",
+          "text": "Wrap yourself in a blanket and breathe slowly",
+          "xp": 10
+        },
+        {
+          "id": "h8",
+          "text": "Wind down tonight with something gentle, like a book or soft music",
+          "xp": 20
+        },
+        {
+          "id": "h9",
+          "text": "Look at the sky for a minute and let your thoughts drift by like clouds",
+          "xp": 15
+        }
+      ]
+    },
+    {
+      "id": "treasure",
+      "label": "Treasure Hunt",
+      "detail": "Find the small joys along the way.",
+      "asset": "Map",
+      "quests": [
+        {
+          "id": "t1",
+          "text": "Find one small thing today that makes you smile",
+          "xp": 10
+        },
+        {
+          "id": "t2",
+          "text": "Look through photos or memories that make you feel warm",
+          "xp": 15
+        },
+        {
+          "id": "t3",
+          "text": "Do something just for fun, with no point or goal",
+          "xp": 20
+        },
+        {
+          "id": "t4",
+          "text": "Learn one tiny new thing about something you are curious about",
+          "xp": 20
+        },
+        {
+          "id": "t5",
+          "text": "Watch or read something that makes you laugh",
+          "xp": 15
+        },
+        {
+          "id": "t6",
+          "text": "Notice something you like: a color, a sound, or a smell",
+          "xp": 10
+        },
+        {
+          "id": "t7",
+          "text": "Make a list of small things you are looking forward to",
+          "xp": 20
+        },
+        {
+          "id": "t8",
+          "text": "Share something you love with someone else",
+          "xp": 20
+        },
+        {
+          "id": "t9",
+          "text": "Play a game, solve a puzzle, or try something playful",
+          "xp": 15
+        }
+      ]
+    }
+  ],
+  "avatar": {
+    "hats": [
+      {
+        "id": "sailor",
+        "label": "Sailor Cap",
+        "cost": 0
+      },
+      {
+        "id": "beanie",
+        "label": "Cozy Beanie",
+        "cost": 0
+      },
+      {
+        "id": "flower",
+        "label": "Flower Crown",
+        "cost": 1200
+      },
+      {
+        "id": "captain",
+        "label": "Captain's Hat",
+        "cost": 2600
+      }
+    ],
+    "jackets": [
+      {
+        "id": "stripes",
+        "label": "Sailor Stripes",
+        "cost": 0
+      },
+      {
+        "id": "pink",
+        "label": "Pink Hoodie",
+        "cost": 0
+      },
+      {
+        "id": "mint",
+        "label": "Mint Jacket",
+        "cost": 1400
+      },
+      {
+        "id": "navy",
+        "label": "Navy Coat",
+        "cost": 2400
+      }
+    ],
+    "accessories": [
+      {
+        "id": "none",
+        "label": "None",
+        "cost": 0
+      },
+      {
+        "id": "telescope",
+        "label": "Telescope",
+        "cost": 0
+      },
+      {
+        "id": "compass",
+        "label": "Compass",
+        "cost": 1000
+      },
+      {
+        "id": "necklace",
+        "label": "Anchor Pendant",
+        "cost": 1500
+      }
+    ],
+    "auras": [
+      {
+        "id": "none",
+        "label": "None",
+        "cost": 0
+      },
+      {
+        "id": "sparkle",
+        "label": "Sparkle ✦",
+        "cost": 0
+      },
+      {
+        "id": "ocean",
+        "label": "Ocean Glow",
+        "cost": 1700
+      },
+      {
+        "id": "cozy",
+        "label": "Warm Glow",
+        "cost": 2000
+      }
+    ],
+    "companions": [
+      {
+        "id": "none",
+        "label": "None",
+        "cost": 0
+      },
+      {
+        "id": "kitten",
+        "label": "Sea Kitten",
+        "cost": 1200
+      },
+      {
+        "id": "corgi",
+        "label": "Corgi",
+        "cost": 1600
+      },
+      {
+        "id": "turtle",
+        "label": "Sea Turtle",
+        "cost": 2000
+      },
+      {
+        "id": "octopus",
+        "label": "Baby Octopus",
+        "cost": 2400
+      }
+    ]
+  },
+  "decor": [
+    {
+      "id": "couch",
+      "label": "Comfy Couch",
+      "cost": 0
+    },
+    {
+      "id": "shelf",
+      "label": "Bookshelf",
+      "cost": 0
+    },
+    {
+      "id": "teaset",
+      "label": "Tea Set",
+      "cost": 0
+    },
+    {
+      "id": "lights",
+      "label": "String Lights",
+      "cost": 900
+    },
+    {
+      "id": "map",
+      "label": "Map Poster",
+      "cost": 1100
+    },
+    {
+      "id": "plant",
+      "label": "Potted Plant",
+      "cost": 800
+    },
+    {
+      "id": "lantern",
+      "label": "Ship Lantern",
+      "cost": 1300
+    }
+  ],
+  "destinations": [
+    {
+      "id": "paris",
+      "label": "Paris",
+      "tagline": "The City of Light that turns everyday moments into magic",
+      "asset": "destination-paris",
+      "color": "#e8ecf2",
+      "accent": "#7a8fa8"
+    },
+    {
+      "id": "kyoto",
+      "label": "Kyoto",
+      "tagline": "Step into the timeless heart of Japan",
+      "asset": "destination-kyoto",
+      "color": "#f0ece8",
+      "accent": "#9a8070"
+    },
+    {
+      "id": "santorini",
+      "label": "Santorini",
+      "tagline": "Where White cliffs meet an endless blue",
+      "asset": "destination-santorini",
+      "color": "#e4ecf4",
+      "accent": "#6a8aaa"
+    },
+    {
+      "id": "bali",
+      "label": "Bali",
+      "tagline": "Island of healing where nature restores",
+      "asset": "destination-bali",
+      "color": "#e8f0ea",
+      "accent": "#6a9070"
+    },
+    {
+      "id": "canada",
+      "label": "Canada",
+      "tagline": "Where wild beauty meets warm hospitality",
+      "asset": "destination-canada",
+      "color": "#eae8f2",
+      "accent": "#8080a8"
+    },
+    {
+      "id": "maldives",
+      "label": "Maldives",
+      "tagline": "Your private slice of a turquoise paradise",
+      "asset": "destination-maldives",
+      "color": "#e2eef2",
+      "accent": "#5a8a98"
+    },
+    {
+      "id": "machupicchu",
+      "label": "Machu Picchu",
+      "tagline": "Above the clouds where you can see how far you have come",
+      "asset": "destination-machupicchu",
+      "color": "#eeeae0",
+      "accent": "#8a7a50"
+    },
+    {
+      "id": "hawaii",
+      "label": "Hawaii",
+      "tagline": "Warm waves, green volcanoes and the spirit of aloha",
+      "asset": "destination-hawaii",
+      "color": "#f0e8e8",
+      "accent": "#9a6868"
+    },
+    {
+      "id": "rome",
+      "label": "Rome",
+      "tagline": "Where ancient history meets timeless elegance",
+      "asset": "destination-rome",
+      "color": "#f0e8e8",
+      "accent": "#9a6868"
+    },
+    {
+      "id": "antarctica",
+      "label": "Antarctica",
+      "tagline": "Where the wisps of snow tickle your face",
+      "asset": "destination-antarctica",
+      "color": "#f0e8e8",
+      "accent": "#9a6868"
+    }
+  ]
+}

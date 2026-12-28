@@ -10,6 +10,7 @@ import SwiftData
 
 @main
 struct EunoraApp: App {
+    init() { EunoraTheme.registerFonts() }
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,

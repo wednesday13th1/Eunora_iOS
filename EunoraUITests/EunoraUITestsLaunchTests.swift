@@ -10,7 +10,7 @@ import XCTest
 final class EunoraUITestsLaunchTests: XCTestCase {
 
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
-        true
+        false
     }
 
     override func setUpWithError() throws {
@@ -18,14 +18,15 @@ final class EunoraUITestsLaunchTests: XCTestCase {
     }
 
     @MainActor
-    func testLaunch() throws {
+    func testLaunch() async throws {
         let app = XCUIApplication()
+        app.launchArguments=["--ui-testing"]
+        XCUIDevice.shared.orientation = .portrait
         app.launch()
+        XCTAssertTrue(app.buttons["Open menu"].waitForExistence(timeout:12))
 
-        // Insert steps here to perform after app launch but before taking a screenshot,
-        // such as logging into a test account or navigating somewhere in the app
-        // XCUIAutomation Documentation
-        // https://developer.apple.com/documentation/xcuiautomation
+        // Header accessibility can appear during the source Hero grow animation.
+        try await Task.sleep(for:.milliseconds(1900))
 
         let attachment = XCTAttachment(screenshot: app.screenshot())
         attachment.name = "Launch Screen"

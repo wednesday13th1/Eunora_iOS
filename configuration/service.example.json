@@ -1,0 +1,5 @@
+{
+  "supabaseURL": "https://YOUR_PROJECT.supabase.co",
+  "anonKey": "YOUR_PUBLIC_PUBLISHABLE_KEY",
+  "loginDomain": "YOUR_LOGIN_DOMAIN"
+}
