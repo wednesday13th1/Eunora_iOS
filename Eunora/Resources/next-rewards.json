@@ -1,0 +1,62 @@
+[
+  {
+    "cost": 800,
+    "label": "Potted Plant"
+  },
+  {
+    "cost": 900,
+    "label": "String Lights"
+  },
+  {
+    "cost": 1000,
+    "label": "Compass"
+  },
+  {
+    "cost": 1100,
+    "label": "Map Poster"
+  },
+  {
+    "cost": 1200,
+    "label": "Sea Kitten Companion"
+  },
+  {
+    "cost": 1300,
+    "label": "Ship Lantern"
+  },
+  {
+    "cost": 1400,
+    "label": "Mint Jacket"
+  },
+  {
+    "cost": 1500,
+    "label": "Anchor Pendant"
+  },
+  {
+    "cost": 1600,
+    "label": "Corgi Companion"
+  },
+  {
+    "cost": 1700,
+    "label": "Ocean Aura"
+  },
+  {
+    "cost": 2000,
+    "label": "Warm Glow Aura"
+  },
+  {
+    "cost": 2000,
+    "label": "Sea Turtle Companion"
+  },
+  {
+    "cost": 2400,
+    "label": "Baby Octopus Companion"
+  },
+  {
+    "cost": 2400,
+    "label": "Navy Coat"
+  },
+  {
+    "cost": 2600,
+    "label": "Captain's Hat"
+  }
+]

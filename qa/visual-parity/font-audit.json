@@ -1,0 +1,188 @@
+[
+  {
+    "web": "playfair-display-latin-400-normal.woff2",
+    "native": "PlayfairDisplay-normal-400.ttf",
+    "weight": 400,
+    "webVersion": "Version 1.203",
+    "nativeVersion": "Version 1.203",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1082,
+      1082
+    ],
+    "descent": [
+      -251,
+      -251
+    ],
+    "commonUnicodeGlyphs": 229,
+    "advanceOrBearingDifferences": [],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "playfair-display-latin-600-normal.woff2",
+    "native": "PlayfairDisplay-normal-600.ttf",
+    "weight": 600,
+    "webVersion": "Version 1.203",
+    "nativeVersion": "Version 1.203",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1082,
+      1082
+    ],
+    "descent": [
+      -251,
+      -251
+    ],
+    "commonUnicodeGlyphs": 229,
+    "advanceOrBearingDifferences": [],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "playfair-display-latin-400-italic.woff2",
+    "native": "PlayfairDisplay-italic-400.ttf",
+    "weight": 400,
+    "webVersion": "Version 1.203",
+    "nativeVersion": "Version 1.203",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1082,
+      1082
+    ],
+    "descent": [
+      -251,
+      -251
+    ],
+    "commonUnicodeGlyphs": 229,
+    "advanceOrBearingDifferences": [],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "quicksand-latin-wght-normal.woff2",
+    "native": "Quicksand-normal-300.ttf",
+    "weight": 300,
+    "webVersion": "Version 3.006",
+    "nativeVersion": "Version 3.006",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1000,
+      1000
+    ],
+    "descent": [
+      -250,
+      -250
+    ],
+    "commonUnicodeGlyphs": 228,
+    "advanceOrBearingDifferences": [],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "quicksand-latin-wght-normal.woff2",
+    "native": "Quicksand-normal-400.ttf",
+    "weight": 400,
+    "webVersion": "Version 3.006",
+    "nativeVersion": "Version 3.006",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1000,
+      1000
+    ],
+    "descent": [
+      -250,
+      -250
+    ],
+    "commonUnicodeGlyphs": 228,
+    "advanceOrBearingDifferences": [
+      171,
+      204,
+      236
+    ],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "quicksand-latin-wght-normal.woff2",
+    "native": "Quicksand-normal-500.ttf",
+    "weight": 500,
+    "webVersion": "Version 3.006",
+    "nativeVersion": "Version 3.006",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1000,
+      1000
+    ],
+    "descent": [
+      -250,
+      -250
+    ],
+    "commonUnicodeGlyphs": 228,
+    "advanceOrBearingDifferences": [
+      171,
+      190,
+      206
+    ],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "quicksand-latin-wght-normal.woff2",
+    "native": "Quicksand-normal-600.ttf",
+    "weight": 600,
+    "webVersion": "Version 3.006",
+    "nativeVersion": "Version 3.006",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1000,
+      1000
+    ],
+    "descent": [
+      -250,
+      -250
+    ],
+    "commonUnicodeGlyphs": 228,
+    "advanceOrBearingDifferences": [
+      8222
+    ],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  },
+  {
+    "web": "quicksand-latin-wght-normal.woff2",
+    "native": "Quicksand-normal-700.ttf",
+    "weight": 700,
+    "webVersion": "Version 3.006",
+    "nativeVersion": "Version 3.006",
+    "unitsPerEm": [
+      1000,
+      1000
+    ],
+    "ascent": [
+      1000,
+      1000
+    ],
+    "descent": [
+      -250,
+      -250
+    ],
+    "commonUnicodeGlyphs": 228,
+    "advanceOrBearingDifferences": [],
+    "scope": "Latin self-hosted subset; this does not prove CJK fallback equivalence"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "B93434C8-FB3B-4E69-9B1D-7B23F7FDDBE8",
+        "deviceName" : "Eunora Web Sync QA",
+        "modelName" : "iPhone 17",
+        "osBuildNumber" : "24A5423a",
+        "osVersion" : "27.0",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 24,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "Eunora · Built with macOS 27.2.1",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1798678701.941,
+  "passedTests" : 24,
+  "result" : "Passed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1798678243.419,
+  "statistics" : [
+    {
+      "subtitle" : "2 test runs",
+      "title" : "2 tests collected performance metrics"
+    }
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - Eunora",
+  "topInsights" : [
+    {
+      "category" : "Longest Test Runs",
+      "impact" : "99% of duration",
+      "text" : "1 longest test run with outlier durations exceeding 5.17s (three standard deviations)"
+    }
+  ],
+  "totalTestCount" : 24
+}

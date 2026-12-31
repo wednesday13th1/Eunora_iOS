@@ -37,13 +37,13 @@ struct FloatingLetterGallery:View {
         }
     }
     private var heading:some View {
-        VStack(spacing:16) {
-            Text("MESSAGES FROM SURVIVORS").font(EunoraTheme.body(12,weight:.bold)).tracking(2.4).foregroundStyle(EunoraTheme.deep)
-            Text("\(Text("Letters in")) \(Text("Bottles").italic().foregroundStyle(EunoraTheme.deep))").font(EunoraTheme.display(30)).accessibilityAddTraits(.isHeader)
+        VStack(spacing:0) {
+            WebText("MESSAGES FROM SURVIVORS",size:12,lineHeight:18,bold:true,color:0x4A6A82,tracking:2.4,centered:true).padding(.bottom,16)
+            WebText(runs:[.init(text:"Letters in "),.init(text:"Bottles",italic:true,color:0x5A7A92)],size:30,lineHeight:36).padding(.bottom,18)
             if viewport.width > 640 {
-                Text("Survivors have sealed their stories in these bottles. Click a bottle, watch the cork fly, and let the letter unfurl.").font(EunoraTheme.body(16)).lineSpacing(7).foregroundStyle(EunoraTheme.muted)
+                Text("Survivors have sealed their stories in these bottles. Click a bottle, watch the cork fly, and let the letter unfurl.").font(EunoraTheme.body(16)).lineSpacing(7).foregroundStyle(EunoraTheme.muted).padding(.bottom,18)
             }
-            Button("Read all \(total) letters",action:onShelf).buttonStyle(WebButtonStyle(secondary:true)).accessibilityIdentifier("all-letters")
+            Button("Read all \(total) letters",action:onShelf).buttonStyle(WebButtonStyle(secondary:true)).accessibilityIdentifier("all-letters").padding(.bottom,10)
             Button(action:onLogin) { HStack(spacing:6) { WebArtwork(name:"icon-heartLetter",width:28,height:24); Text("Write your own letter") } }.buttonStyle(WebButtonStyle(secondary:true))
         }.multilineTextAlignment(.center)
     }

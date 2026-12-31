@@ -1,0 +1,15 @@
+[
+  {
+    "test": "testLaunchPerformance",
+    "metric": "Duration (AppLaunch), s",
+    "average": 4.829,
+    "values": [
+      5.735455,
+      4.723068,
+      4.40238,
+      4.478744,
+      4.80432
+    ],
+    "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+  }
+]

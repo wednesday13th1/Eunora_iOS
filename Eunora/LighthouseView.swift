@@ -14,22 +14,27 @@ struct LighthouseView:View {
     @Bindable var draft:LighthouseDraft
     private let tabs=[("help","Get Help Now","SOS"),("learn","Learn","BookStack"),("quiz","Self-Check","Thought"),("resources","Resources","Flashlight"),("family","For family & friends","icon-blueHeart")]
     var body:some View {
-        VStack(alignment:.leading,spacing:32) {
-            SectionHeading(eyebrow:"Your guiding light",title:"",emphasis:"The Lighthouse",detail:"Learn about anorexia from trusted medical sources, check in with yourself through a gentle self-assessment, and find immediate help if you need it.")
+        VStack(alignment:.leading,spacing:0) {
+            VStack(alignment:.leading,spacing:0) {
+                WebText("YOUR GUIDING LIGHT",size:12,lineHeight:18,color:0x8A7050,tracking:2.4).padding(.bottom,16)
+                WebText(runs:[.init(text:"The Lighthouse",italic:true,color:0xC49A42)],size:28,lineHeight:33.6,serif:true,centered:false,heading:true).padding(.bottom,20)
+                WebText("Learn about anorexia from trusted medical sources, check in with yourself through a gentle self-assessment, and find immediate help if you need it.",size:16,lineHeight:28.8,color:0x6A8A98).frame(maxWidth:440,alignment:.leading)
+            }.padding(.bottom,48)
             HStack(alignment:.bottom,spacing:20) {
                 WebArtwork(name:"lighthouse",width:80,height:160)
-                Text("\"A lighthouse does not chase ships. It stands steady, casting light so you can find your own way.\"").font(EunoraTheme.body(14)).italic().lineSpacing(7).foregroundStyle(EunoraTheme.muted).frame(maxWidth:180).padding(.bottom,24)
+                WebText(runs:[.init(text:"\"A lighthouse does not chase ships. It stands steady, casting light so you can find your own way.\"",italic:true,color:0x7A8A7A)],size:14,lineHeight:23.1,serif:false,centered:false,heading:false).frame(maxWidth:180).padding(.bottom,24)
             }
-            LazyVGrid(columns:[GridItem(.adaptive(minimum:140),spacing:8)],spacing:8) {
+            WebFlowLayout(gap:8) {
                 ForEach(tabs,id:\.0) { id,label,asset in
                     Button { draft.tab=id } label: {
-                        HStack(spacing:8) { WebArtwork(name:asset,width:24,height:18); Text(label).font(EunoraTheme.body(14,weight:.bold)) }
-                            .frame(maxWidth:.infinity,minHeight:44).padding(.horizontal,8)
+                        HStack(spacing:8) { Group { if id == "family" { Text("🫂").font(.system(size:16)) } else { WebArtwork(name:asset,width:24,height:18) } }; Text(label).font(EunoraTheme.body(14,weight:.bold));if id == "help" { Text("URGENT").font(EunoraTheme.body(10,weight:.bold)).foregroundStyle(.white).padding(.horizontal,7).padding(.vertical,1).background(Color(hex:0xC84040),in:Capsule()) } }
+                            .padding(.horizontal,22).padding(.vertical,10).frame(minHeight:44)
                             .background(draft.tab == id ? EunoraTheme.steel.opacity(0.22) : .white.opacity(0.6),in:Capsule())
                             .overlay(Capsule().stroke(EunoraTheme.steel.opacity(draft.tab == id ? 1 : 0.25),lineWidth:1.5))
                     }.buttonStyle(.plain).accessibilityAddTraits(draft.tab == id ? .isSelected : [])
                 }
             }
+            .padding(.top,52).padding(.bottom,32)
             // Each panel retains its state; switching tabs does not fetch or reset draft.answers.
             if draft.tab == "help" { help }
             if draft.tab == "learn" { learn }
@@ -38,28 +43,30 @@ struct LighthouseView:View {
             if draft.tab == "family" { FamilyGuideView() }
         }.padding(.horizontal,EunoraTheme.pageInset).padding(.vertical,120).frame(maxWidth:.infinity)
             .background(LinearGradient(colors:[EunoraTheme.foam,EunoraTheme.sand,Color(hex:0xF8F3EE)],startPoint:.top,endPoint:.bottom))
+            .overlay(alignment:.bottom) { OceanWaves(colors:[EunoraTheme.sand,EunoraTheme.sky,EunoraTheme.steel]).frame(height:100).allowsHitTesting(false) }
     }
     private var help:some View {
-        VStack(alignment:.leading,spacing:20) {
+        VStack(alignment:.leading,spacing:16) {
             VStack(alignment:.leading,spacing:12) {
                 WebArtwork(name:"Siren",width:54,height:40)
                 Text("In a medical emergency, call 911 immediately").font(EunoraTheme.body(17,weight:.bold)).foregroundStyle(Color(hex:0xC84040))
                 Text("If you or someone you know is in immediate physical danger, including medical complications from an eating disorder, do not wait. Call emergency services right away.").font(EunoraTheme.body(14)).lineSpacing(7)
-                Link("Call 911",destination:URL(string:"tel:911")!).buttonStyle(WebButtonStyle())
-            }.modifier(WebCard())
+                Link("Call 911",destination:URL(string:"tel:911")!).font(EunoraTheme.body(16,weight:.bold)).tracking(0.8).foregroundStyle(.white).padding(.horizontal,28).padding(.vertical,12).background(Color(hex:0xC84040),in:Capsule()).frame(minHeight:44)
+            }.padding(20).frame(maxWidth:.infinity,alignment:.leading).background(Color(hex:0xC84040).opacity(0.08),in:RoundedRectangle(cornerRadius:20)).overlay(RoundedRectangle(cornerRadius:20).stroke(Color(hex:0xC84040).opacity(0.3),lineWidth:2)).padding(.bottom,8)
             ForEach(LighthouseData.shared.helplines.indices,id:\.self) { index in
                 let resource=LighthouseData.shared.helplines[index]
+                let color=Color(hex:EunoraTheme.helplineColors[index])
                 VStack(alignment:.leading,spacing:12) {
                     HStack(spacing:12) {
-                        WebArtwork(name:["Phone","chatbubble","Floaty","seashell","starfish","coral"][index],width:44,height:32)
+                        WebArtwork(name:["Phone","chatbubble","Floaty","seashell","starfish","coral"][index],width:26,height:26).frame(width:44,height:44).background(color.opacity(32.0/255),in:RoundedRectangle(cornerRadius:12))
                         VStack(alignment:.leading,spacing:4) { Text(resource.name).font(EunoraTheme.body(15,weight:.bold)); Text(LocalizedStringKey(resource.sub)).font(EunoraTheme.body(12)).foregroundStyle(EunoraTheme.deep) }
                     }
-                    Text(LocalizedStringKey(resource.desc)).font(EunoraTheme.body(13)).lineSpacing(6).foregroundStyle(EunoraTheme.muted)
+                    WebText(resource.desc,size:13,lineHeight:20.15,color:0x6A8A98).padding(.bottom,2)
                     if let phone=resource.phone,let url=URL(string:"tel:"+phone.filter(\.isNumber)) {
-                        Link(phone,destination:url).font(EunoraTheme.body(13,weight:.bold)).frame(minHeight:44)
+                        Link(phone,destination:url).font(EunoraTheme.body(13,weight:.bold)).padding(.horizontal,16).padding(.vertical,8).background(color.opacity(24.0/255),in:Capsule()).overlay(Capsule().stroke(color.opacity(53.0/255),lineWidth:1)).frame(minHeight:44)
                     }
                     if let text=resource.text { Text("Text: "+text).font(EunoraTheme.body(13)).padding(8).background(EunoraTheme.sand.opacity(0.2),in:Capsule()) }
-                }.frame(maxWidth:.infinity,alignment:.leading).modifier(WebCard())
+                }.padding(.horizontal,24).padding(.vertical,22).frame(maxWidth:.infinity,alignment:.leading).background(.white.opacity(0.75),in:RoundedRectangle(cornerRadius:20)).overlay(RoundedRectangle(cornerRadius:20).stroke(color.opacity(48.0/255),lineWidth:1.5)).modifier(WebCardMotion(index:index))
             }
             Text("You deserve support right now. Not later, not when you are \"sick enough.\"").font(EunoraTheme.body(14,weight:.bold)).lineSpacing(7).multilineTextAlignment(.center)
         }
@@ -83,10 +90,10 @@ struct LighthouseView:View {
             ForEach(LighthouseData.shared.resources.indices,id:\.self) { i in
                 let resource=LighthouseData.shared.resources[i]
                 VStack(alignment:.leading,spacing:12) {
-                    Button { draft.expanded = draft.expanded == resource.name ? nil : resource.name } label: {
+                    Button { draft.activeResource = draft.activeResource == resource.name ? nil : resource.name } label: {
                         HStack { VStack(alignment:.leading,spacing:4) { Text(resource.name).font(EunoraTheme.body(15,weight:.bold)); Text(resource.desc).font(EunoraTheme.body(13)).lineSpacing(6).foregroundStyle(EunoraTheme.muted) }; Spacer(); Text("›") }
                     }.buttonStyle(.plain)
-                    if draft.expanded == resource.name {
+                    if draft.activeResource == resource.name {
                         Text(resource.contact).font(EunoraTheme.body(14))
                         Link("Visit resource →",destination:URL(string:resource.link)!).buttonStyle(WebButtonStyle(secondary:true))
                     }
@@ -99,7 +106,7 @@ struct LighthouseView:View {
             VStack(alignment:.leading,spacing:8) {
                 Text("This is a self-reflection tool, not a medical diagnosis").font(EunoraTheme.body(14,weight:.bold))
                 Text("This brief check-in is meant to help you notice patterns in your own experience. It cannot diagnose any condition. If you are concerned about your health, please reach out to a doctor, counselor, or one of the helplines on this page.").font(EunoraTheme.body(13)).lineSpacing(7)
-            }.modifier(WebCard())
+            }.padding(.horizontal,24).padding(.vertical,18).background(EunoraTheme.gold.opacity(0.08),in:RoundedRectangle(cornerRadius:16)).overlay(RoundedRectangle(cornerRadius:16).stroke(EunoraTheme.gold.opacity(0.3),lineWidth:1.5)).padding(.bottom,8)
             if draft.done { result } else {
                 ForEach(LighthouseData.shared.questions.indices,id:\.self) { index in
                     VStack(alignment:.leading,spacing:16) {
@@ -112,7 +119,7 @@ struct LighthouseView:View {
                                     .accessibilityLabel("Question \(index+1): \(label)").accessibilityAddTraits(draft.answers[index] == value ? .isSelected : [])
                             }
                         }.buttonStyle(.plain)
-                    }.modifier(WebCard())
+                    }.padding(.horizontal,24).padding(.vertical,22).background(.white.opacity(0.72),in:RoundedRectangle(cornerRadius:18)).overlay(RoundedRectangle(cornerRadius:18).stroke(EunoraTheme.steel.opacity(0.2),lineWidth:1.5))
                 }
                 Text("\(draft.answers.count) of 8 answered").font(EunoraTheme.body(12))
                 Button("See my results") { draft.done=true }.buttonStyle(WebButtonStyle()).disabled(draft.answers.count != 8)

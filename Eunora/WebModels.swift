@@ -7,6 +7,7 @@ struct WebLetter: Codable, Identifiable, Sendable {
     let glassColor: String
     let text: String
     var translations:[String:String]? = nil
+    var floatDelay:Double? = nil
     static let bundled:[WebLetter] = BundleData.load("letters")
 }
 struct WebQuest: Codable, Identifiable, Sendable {
@@ -21,6 +22,7 @@ struct QuestCategory: Codable, Identifiable, Sendable {
     let asset: String
     let quests: [WebQuest]
 }
+struct NextReward:Decodable { let cost:Int;let label:String;static let all:[NextReward]=BundleData.load("next-rewards") }
 struct CatalogItem: Codable, Identifiable, Sendable {
     let id: String
     let label: String

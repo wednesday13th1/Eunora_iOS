@@ -25,6 +25,12 @@ struct ServiceFailure: LocalizedError, Sendable {
 }
 
 // Read caching is separated from mutations. Only GETs are coalesced; no writes are retried.
+nonisolated struct NetworkDiagnostics:Codable,Sendable {
+    var physicalRequests=0
+    var cacheHits=0
+    var coalescedReads=0
+    var routes:[String:Int]=[:]
+}
 actor EunoraService {
     static let shared = EunoraService()
     private let configuration: PublicServiceConfiguration
@@ -32,6 +38,8 @@ actor EunoraService {
     private struct Flight { let id:UUID; let task:Task<Data,Error>; var waiters:Set<UUID> }
     private var inFlight: [String: Flight] = [:]
     private var generation=UUID()
+    private var diagnostics=NetworkDiagnostics()
+    func diagnosticsSnapshot()->NetworkDiagnostics { diagnostics }
     private var cached: [String: (Date, Data)] = [:]
     init() {
         let url = Bundle.main.url(forResource: "service", withExtension: "json")!
@@ -46,8 +54,9 @@ actor EunoraService {
         // Token is in memory only, and separates anonymous and authenticated response caches.
         let key = path + "|" + (token ?? "visitor")
         if method == "GET" {
-            if let (date, data) = cached[key], Date().timeIntervalSince(date) < ttl { return data }
+            if let (date, data) = cached[key], Date().timeIntervalSince(date) < ttl { diagnostics.cacheHits += 1;return data }
             if var flight = inFlight[key] {
+                diagnostics.coalescedReads += 1
                 let waiter=UUID(); flight.waiters.insert(waiter); inFlight[key]=flight
                 return try await awaitRead(flight,key:key,waiter:waiter,version:generation)
             }
@@ -59,6 +68,9 @@ actor EunoraService {
         if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("return=representation", forHTTPHeaderField: "Prefer")
+        diagnostics.physicalRequests += 1
+        let route=method+" "+String(path.split(separator:"?",maxSplits:1).first ?? "")
+        diagnostics.routes[route,default:0] += 1
         let session = session
         let task = Task<Data, Error> {
             let (data, response) = try await session.data(for: request)

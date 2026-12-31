@@ -20,6 +20,7 @@ import Observation
 @MainActor @Observable final class LighthouseDraft {
     var tab="help"
     var expanded:String?
+    var activeResource:String?
     var answers:[Int:Int]=[:]
     var done=false
 }

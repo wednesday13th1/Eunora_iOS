@@ -1,0 +1,65 @@
+[
+  {
+    "metric": "Clock Monotonic Time, s",
+    "average": 12.975,
+    "values": [
+      13.084712,
+      12.845194,
+      12.995435
+    ]
+  },
+  {
+    "metric": "CPU Instructions Retired (Phase2Baseline), kI",
+    "average": 31840548.33,
+    "values": [
+      32277697.051,
+      31636106.294,
+      31607841.645
+    ]
+  },
+  {
+    "metric": "Memory Peak Physical (Phase2Baseline), kB",
+    "average": 82059.189,
+    "values": [
+      80628.304,
+      82496.104,
+      83053.16
+    ]
+  },
+  {
+    "metric": "Absolute Memory Physical (Phase2Baseline), kB",
+    "average": 78247.187,
+    "values": [
+      78056.04,
+      78318.184,
+      78367.336
+    ]
+  },
+  {
+    "metric": "Memory Physical (Phase2Baseline), kB",
+    "average": -3145.72,
+    "values": [
+      -999.4,
+      -3981.312,
+      -4456.448
+    ]
+  },
+  {
+    "metric": "CPU Cycles (Phase2Baseline), kC",
+    "average": 12504465.154,
+    "values": [
+      12737111.133,
+      12184144.598,
+      12592139.732
+    ]
+  },
+  {
+    "metric": "CPU Time (Phase2Baseline), s",
+    "average": 5.914,
+    "values": [
+      5.981294,
+      5.750097,
+      6.011223
+    ]
+  }
+]

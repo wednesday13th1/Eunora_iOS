@@ -1,0 +1,79 @@
+[
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Cycles (Eunora), kC",
+    "average": 8716060.244,
+    "values": [
+      8273446.259,
+      8404963.247,
+      9469771.227
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Clock Monotonic Time, s",
+    "average": 9.624,
+    "values": [
+      9.646906,
+      9.676735,
+      9.547959
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Memory Physical (Eunora), kB",
+    "average": 1507.328,
+    "values": [
+      507.904,
+      147.456,
+      3866.624
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Memory Peak Physical (Eunora), kB",
+    "average": 89923.565,
+    "values": [
+      88607.384,
+      88738.456,
+      92424.856
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Absolute Memory Physical (Eunora), kB",
+    "average": 87908.333,
+    "values": [
+      86657.688,
+      86674.072,
+      90393.24
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Instructions Retired (Eunora), kI",
+    "average": 22595921.019,
+    "values": [
+      22447104.413,
+      22587985.292,
+      22752673.351
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Time (Eunora), s",
+    "average": 3.821,
+    "values": [
+      3.904945,
+      3.966171,
+      3.590941
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+  }
+]

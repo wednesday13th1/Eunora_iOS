@@ -1,0 +1,92 @@
+[
+  {
+    "test": "testLaunchPerformance",
+    "metric": "Duration (AppLaunch), s",
+    "average": 3.62,
+    "values": [
+      4.358581,
+      3.318201,
+      3.896277,
+      2.894518,
+      3.630928
+    ],
+    "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "Clock Monotonic Time, s",
+    "average": 11.03,
+    "values": [
+      11.175384,
+      10.695749,
+      11.217642
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "CPU Instructions Retired (Phase2Baseline), kI",
+    "average": 31996745.376,
+    "values": [
+      32423912.439,
+      31691311.341,
+      31875012.349
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.instructions_retired"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "Memory Peak Physical (Phase2Baseline), kB",
+    "average": 83703.035,
+    "values": [
+      81545.808,
+      84789.84,
+      84773.456
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_peak"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "Absolute Memory Physical (Phase2Baseline), kB",
+    "average": 78279.931,
+    "values": [
+      78137.936,
+      78187.088,
+      78514.768
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_absolute"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "Memory Physical (Phase2Baseline), kB",
+    "average": -4997.12,
+    "values": [
+      -2605.056,
+      -6553.6,
+      -5832.704
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "CPU Cycles (Phase2Baseline), kC",
+    "average": 12451836.539,
+    "values": [
+      14112719.264,
+      11314757.015,
+      11928033.339
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.cycles"
+  },
+  {
+    "test": "testPhase2BaselineInteractionMetrics",
+    "metric": "CPU Time (Phase2Baseline), s",
+    "average": 3.359,
+    "values": [
+      3.782283,
+      3.005125,
+      3.290513
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.time"
+  }
+]

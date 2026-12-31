@@ -1,0 +1,92 @@
+[
+  {
+    "test": "testLaunchPerformance",
+    "metric": "Duration (AppLaunch), s",
+    "average": 4.743,
+    "values": [
+      4.828677,
+      4.481093,
+      4.876398,
+      4.887677,
+      4.643321
+    ],
+    "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Cycles (Eunora), kC",
+    "average": 8439649.344,
+    "values": [
+      8339747.437,
+      8533305.65,
+      8445894.946
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Clock Monotonic Time, s",
+    "average": 9.776,
+    "values": [
+      9.739817,
+      9.797126,
+      9.790957
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Memory Physical (Eunora), kB",
+    "average": 333.141,
+    "values": [
+      475.136,
+      540.672,
+      -16.384
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Memory Peak Physical (Eunora), kB",
+    "average": 91785.904,
+    "values": [
+      91572.912,
+      92048.048,
+      91736.752
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "Absolute Memory Physical (Eunora), kB",
+    "average": 89710.597,
+    "values": [
+      89508.528,
+      89885.36,
+      89737.904
+    ],
+    "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Instructions Retired (Eunora), kI",
+    "average": 22454125.628,
+    "values": [
+      22392857.011,
+      22305662.298,
+      22663857.576
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+  },
+  {
+    "test": "testPhase2PublicInteractionMetrics",
+    "metric": "CPU Time (Eunora), s",
+    "average": 3.97,
+    "values": [
+      3.919242,
+      4.026451,
+      3.964744
+    ],
+    "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+  }
+]

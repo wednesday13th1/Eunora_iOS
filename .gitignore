@@ -3,6 +3,8 @@ scripts/node_modules/
 # Local Eunora service configuration
 /Eunora/Resources/service.json
 /Configuration/Eunora-Info.plist
+/Configuration/Eunora.xcconfig
+/Configuration/Eunora-Private.xcconfig
 
 # Xcode user settings and generated build products
 xcuserdata/
@@ -13,3 +15,15 @@ build/
 
 # macOS metadata
 .DS_Store
+
+# Full-resolution QA captures and raw recordings stay local.
+# Commit the compact review JPEGs, diff images, JSON, and comparison videos.
+/qa/visual-parity/web/*.png
+/qa/visual-parity/ios-before/*.png
+/qa/visual-parity/ios-after/*.png
+!/qa/visual-parity/ios-after/main-normal-root.png
+!/qa/visual-parity/ios-after/normal-launch-root.png
+/qa/visual-parity/motion/*.png
+/qa/visual-parity/motion/*.mp4
+!/qa/visual-parity/motion/compare-*.mp4
+!/qa/visual-parity/motion/*-cfr.mp4

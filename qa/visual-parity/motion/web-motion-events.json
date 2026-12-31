@@ -1,0 +1,22 @@
+[
+  {
+    "event" : "hero-dom-ready",
+    "webMilliseconds" : 632
+  },
+  {
+    "event" : "floating-bottle-click",
+    "webMilliseconds" : 8723
+  },
+  {
+    "event" : "shelf-maya-click",
+    "webMilliseconds" : 14861
+  },
+  {
+    "event" : "gumball-handle-click",
+    "webMilliseconds" : 20887
+  },
+  {
+    "event" : "gumball-open-click",
+    "webMilliseconds" : 23213
+  }
+]

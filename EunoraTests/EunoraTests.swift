@@ -70,13 +70,15 @@ import XCTest
         let previous=scene.windows.first { $0.isKeyWindow }
         defer { previous?.makeKey() }
         for size in sizes {
-            let host=UIHostingController(rootView:HeroView(height:size.height,onEnter:{}).frame(width:size.width,height:size.height).environment(\.eunoraMotionActive,false))
+            let host=UIHostingController(rootView:HeroView(height:size.height,onEnter:{}).frame(width:size.width,height:size.height).coordinateSpace(name:"voyage").environment(\.eunoraMotionActive,false).ignoresSafeArea())
+            host.safeAreaRegions=[]
             let window=UIWindow(windowScene:scene)
-            window.rootViewController=host
-            window.frame=CGRect(origin:.zero,size:size)
-            window.makeKeyAndVisible()
-            host.view.frame=CGRect(origin:.zero,size:size)
-            host.view.setNeedsLayout(); host.view.layoutIfNeeded()
+            let container=UIViewController();window.rootViewController=container
+            window.frame=CGRect(origin:.zero,size:size);window.makeKeyAndVisible()
+            container.addChild(host);container.view.addSubview(host.view);host.didMove(toParent:container)
+            host.view.translatesAutoresizingMaskIntoConstraints=false
+            NSLayoutConstraint.activate([host.view.leadingAnchor.constraint(equalTo:container.view.leadingAnchor),host.view.topAnchor.constraint(equalTo:container.view.topAnchor),host.view.widthAnchor.constraint(equalToConstant:size.width),host.view.heightAnchor.constraint(equalToConstant:size.height)])
+            container.view.setNeedsLayout();container.view.layoutIfNeeded();host.view.setNeedsLayout();host.view.layoutIfNeeded()
             try await Task.sleep(for:.milliseconds(200))
             let renderer=UIGraphicsImageRenderer(size:size)
             var rendered=false
@@ -88,6 +90,13 @@ import XCTest
             let pointer=try XCTUnwrap(CFDataGetBytePtr(bytes))
             let offset=min(CFDataGetLength(bytes)-4,cg.bytesPerRow*(cg.height/2)+(cg.width/2)*4)
             XCTAssertGreaterThan(Int(pointer[offset])+Int(pointer[offset+1])+Int(pointer[offset+2]),30,"A black or transparent capture is not a layout result")
+            if size.width == 375 && size.height == 667 {
+                func frames(_ view:UIView) {
+                    if let canvas=view as? WebTextCanvas { print("WEB_TEXT_RECT",canvas.accessibilityLabel ?? "",canvas.convert(canvas.bounds,to:host.view)) }
+                    view.subviews.forEach(frames)
+                }
+                frames(host.view)
+            }
             let attachment=XCTAttachment(image:image)
             attachment.name="home-\(Int(size.width))x\(Int(size.height))"
             attachment.lifetime = .keepAlways

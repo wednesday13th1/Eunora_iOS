@@ -7,6 +7,7 @@ struct LetterShelfView:View {
     @State private var query=""
     @State private var count=24
     @State private var filtered:[WebLetter]=[]
+    @State private var previews:[Int:String]=[:]
     @Environment(\.locale) private var locale
     var body:some View {
         GeometryReader { geometry in
@@ -32,7 +33,7 @@ struct LetterShelfView:View {
                                         RoundedRectangle(cornerRadius:6).fill(tint(letter.glassColor)).frame(width:14,height:34).padding(.top,2)
                                         VStack(alignment:.leading,spacing:3) {
                                             Text(letter.name).font(EunoraTheme.body(14,weight:.bold))
-                                            Text(LocalizedStringKey(letter.preview)).font(EunoraTheme.body(12.5)).lineSpacing(6).foregroundStyle(EunoraTheme.muted)
+                                            Text(previews[letter.id] ?? letter.preview).font(EunoraTheme.body(12.5)).lineSpacing(6).foregroundStyle(EunoraTheme.muted)
                                         }.frame(maxWidth:.infinity,alignment:.leading)
                                     }.padding(.horizontal,16).padding(.vertical,14).frame(maxWidth:.infinity,alignment:.leading)
                                         .background(.white,in:RoundedRectangle(cornerRadius:16)).overlay(RoundedRectangle(cornerRadius:16).stroke(EunoraTheme.steel.opacity(0.3),lineWidth:1.5))
@@ -41,7 +42,7 @@ struct LetterShelfView:View {
                         }
                         if filtered.isEmpty { Text("No letters match.").font(EunoraTheme.body(14)).foregroundStyle(EunoraTheme.muted).padding(30) }
                         if filtered.count > count { Button("Show more") { count += 24 }.buttonStyle(WebButtonStyle(secondary:true)).padding(.top,18) }
-                    }.padding(22)
+                    }.scrollEdgeEffectHidden().padding(22)
                 }.frame(maxWidth:960,maxHeight:geometry.size.height*0.88)
                     .background(Color(hex:0xF8F3EE),in:RoundedRectangle(cornerRadius:24))
                     .shadow(color:Color(hex:0x14283C).opacity(0.4),radius:40,y:30).padding(16)
@@ -53,8 +54,18 @@ struct LetterShelfView:View {
             .onChange(of:locale.identifier) { _,_ in filter() }
     }
     private func filter() {
+        let code=locale.language.languageCode?.identifier ?? "en"
+        let bundle=Bundle.main.path(forResource:code,ofType:"lproj").flatMap(Bundle.init(path:)) ?? .main
+        previews=Dictionary(uniqueKeysWithValues:store.letters.map { letter in
+            let preview:String
+            if letter.id >= 1000,let translated=letter.translations?[code] {
+                let first=translated.components(separatedBy:CharacterSet(charactersIn:".!?\n")).first?.trimmingCharacters(in:.whitespaces) ?? ""
+                preview=String(first.prefix(48))+"…"
+            } else { preview=bundle.localizedString(forKey:letter.preview,value:letter.preview,table:nil) }
+            return (letter.id,preview)
+        })
         let value=query.trimmingCharacters(in:.whitespacesAndNewlines)
-        filtered=value.isEmpty ? store.letters : store.letters.filter { ($0.name+" "+$0.preview).localizedCaseInsensitiveContains(value) }
+        filtered=value.isEmpty ? store.letters : store.letters.filter { ($0.name+" "+(previews[$0.id] ?? $0.preview)).localizedCaseInsensitiveContains(value) }
     }
     private func tint(_ value:String)->Color {
         let palette:[String:UInt32] = ["#4e7d70":0x4E7D70,"#3d6878":0x3D6878,"#4a6875":0x4A6875,"#7d6040":0x7D6040,"#3d6880":0x3D6880,"#4a5878":0x4A5878]

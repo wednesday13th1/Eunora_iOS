@@ -1,0 +1,894 @@
+{
+  "generatedAt": "2026-12-31T01:32:27.271806+00:00",
+  "phase": 2,
+  "status": "public-native-update-tested; full-parity-not-certified",
+  "references": {
+    "frontend": "1cd7601729a81941ea50bc3448c2dc7a09b9656b",
+    "backend": "3914ba2503a7fba6ca9f232980f448e5dbd63e3a",
+    "defaultBranch": "main",
+    "website": "https://eunora-frontend.edococo4.workers.dev/",
+    "browserCheckedAtUTC": "2026-12-31T00:36:49.222Z",
+    "previousBrowserCheckUTC": "2026-12-28T08:57:36Z–08:58:13Z",
+    "publishedJS": "index-CkGugulA.js",
+    "publishedCSS": "index-D0iJANtE.css",
+    "publishedSourceDifference": "No changed bundle observed in public scope; authenticated scope unavailable. Web page-anchor residual offsets recorded separately."
+  },
+  "baseline": {
+    "commit": "65d74785456c8df3845f799bd638eb57231f563f",
+    "bundle": "app.eunora.Phase2Baseline",
+    "instrumentation": "Identical optional network diagnostic counters only; no baseline UI change."
+  },
+  "executionMismatch": {
+    "cause": "Xcode was running a different project and bundle, matching the six-tab user recording.",
+    "recordedProject": "/Users/kii/Documents/Eunora_ios/Eunora_ios.xcodeproj",
+    "recordedBundle": "devplaceholder.N1JM2UN4.Eunora-ios",
+    "updatedProject": "/Users/kii/Desktop/Eunora/Eunora.xcodeproj",
+    "updatedBundle": "pudding.inoue.Eunora",
+    "root": "EunoraApp → ContentView / NativeWebVoyage",
+    "data": "Original Item schema retained. Neither app was uninstalled or reset. Cross-bundle migration is not implemented."
+  },
+  "viewports": [
+    {
+      "width": 375,
+      "height": 667
+    },
+    {
+      "width": 375,
+      "height": 812
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 393,
+      "height": 852
+    },
+    {
+      "width": 402,
+      "height": 874
+    },
+    {
+      "width": 430,
+      "height": 932
+    },
+    {
+      "width": 440,
+      "height": 956
+    }
+  ],
+  "images": {
+    "counts": {
+      "web": 189,
+      "ios-before": 162,
+      "ios-after": 191,
+      "diff": 189,
+      "motion": 126
+    },
+    "comparisons": "comparisons.json",
+    "gallery": "index.html",
+    "raw": "Original embedded color profiles retained. Gallery/difference use sRGB, 1 pixel/point.",
+    "acceptance": "Capture success is not a 2pt, 50ms, 60fps or complete pixel-parity certification."
+  },
+  "tokens": {
+    "colors": {
+      "steel": "#9AB3CA",
+      "sky": "#C6DDED",
+      "sand": "#E0D8D0",
+      "foam": "#DFEAEB",
+      "navy": "#2C4A5C",
+      "muted": "#6A8A98",
+      "deep": "#5A7A92",
+      "gold": "#C49A42",
+      "paper": [
+        "#F8F0E4",
+        "#EDDEC8"
+      ],
+      "ink": "#3A2A1A"
+    },
+    "fonts": "Playfair Display 1.203 / Quicksand 3.006; font-audit.json",
+    "layoutEvidence": [
+      "web/computed-styles.json",
+      "web/public-state-computed-styles.json",
+      "ios-after/text-rects.json"
+    ],
+    "hero375": "327pt text width; heading y158 height92; body y274 height189; CoreText line boxes tested against WebKit",
+    "heroGeometryEvidence": "hero-geometry.json",
+    "backdropBlur": {
+      "letter": 12,
+      "shelfAndInformation": 6,
+      "implementation": "Blur the paused native background, rather than introducing a system material tint."
+    }
+  },
+  "motion": {
+    "sourceMilliseconds": {
+      "introGrow": 1700,
+      "introReveal": 1700,
+      "cork": 650,
+      "shake": 500,
+      "letterOpen": 1420,
+      "unfurl": 900,
+      "textStart": 1080,
+      "textFade": 800,
+      "gumballHandle": 1200,
+      "gumballDropStart": 1300,
+      "gumballDrop": 750
+    },
+    "scrollEvidence": [
+      "motion/native-scroll-progress.json",
+      "motion/web-scroll-progress.json"
+    ],
+    "scrollCoverage": "7 sizes × 0/25/50/75/100% forward + 75/50/25/0% reverse; each side 63 captures. Infinite animation clocks normalized to zero in this test. Native sample isolates production Hero/Destination without the global header.",
+    "timingAcceptance": "Pure function boundaries and source durations tested; no end-to-end 50ms tolerance certification.",
+    "videos": [
+      "motion/compare-intro.mp4",
+      "motion/compare-letters.mp4",
+      "motion/compare-gumball.mp4"
+    ],
+    "editingManifest": "motion/comparison-edits.json",
+    "recordingMetadata": "motion/ios-public-motion-aligned.recording.json",
+    "rawNotes": "Earlier ios-public-motion.mp4 is superseded for Intro and backdrop blur. Final Intro uses ios-intro-final.mp4; final Letters/Gumball use ios-public-motion-aligned.mp4. Web recording is from Dec28, same published bundle; native final recording is Dec31. Quests, suggested names, decor phase and random bonus text can differ.",
+    "introFix": "Explicit TimelineView samples prevent delayed implicit wordmark animations losing initial values during first layout. Four SVG segments use 4pt stroke after 2× viewBox scaling. Source durations preserved."
+  },
+  "tests": {
+    "finalResultBundle": "/private/tmp/eunora-phase2-delivery.xcresult",
+    "matrixResultBundle": "/private/tmp/eunora-phase2-complete.xcresult",
+    "configuration": "Release Simulator ENABLE_TESTABILITY=YES -D PARITY_CAPTURE, serial",
+    "regular": 21,
+    "finalEvidenceTests": 3,
+    "total": 24,
+    "failures": 0,
+    "matrixTests": 25,
+    "matrixFailures": 0,
+    "original13": "All retained and passed. Six Swift Testing, one responsive snapshot, five UI tests, one launch test.",
+    "newRegression": "4 unit tests + 4 UI tests; normal-root launch, age boundary, CoreText line boxes, motion boundaries, build marker, public forms, Safe Area, crew slider state.",
+    "captureOnlyWKWebView": true,
+    "additionalReviewResultBundle": "/private/tmp/eunora-phase2-aligned-review.xcresult",
+    "additionalReviewTests": 2,
+    "matrixScope": "27 public component states at seven logical sizes, first viewport. Does not cover every scroll position, focus/keyboard/error/locale/Dynamic Type state. Header/Safe Area integration is checked separately by UI tests and actual normal launch."
+  },
+  "performance": {
+    "environment": "iPhone 17 Simulator, iOS27.0, Xcode27.3; Release with testability; no real device.",
+    "method": "Three repetitions: menu → Letters → shelf → search Maya → open → wait 2s → close → Home. Includes XCTest automation and waits, not tap response. Launch metric has five samples. First-interactive AX has three samples and includes automation.",
+    "beforeInitial": [
+      {
+        "metric": "Clock Monotonic Time, s",
+        "average": 12.975,
+        "values": [
+          13.084712,
+          12.845194,
+          12.995435
+        ]
+      },
+      {
+        "metric": "CPU Instructions Retired (Phase2Baseline), kI",
+        "average": 31840548.33,
+        "values": [
+          32277697.051,
+          31636106.294,
+          31607841.645
+        ]
+      },
+      {
+        "metric": "Memory Peak Physical (Phase2Baseline), kB",
+        "average": 82059.189,
+        "values": [
+          80628.304,
+          82496.104,
+          83053.16
+        ]
+      },
+      {
+        "metric": "Absolute Memory Physical (Phase2Baseline), kB",
+        "average": 78247.187,
+        "values": [
+          78056.04,
+          78318.184,
+          78367.336
+        ]
+      },
+      {
+        "metric": "Memory Physical (Phase2Baseline), kB",
+        "average": -3145.72,
+        "values": [
+          -999.4,
+          -3981.312,
+          -4456.448
+        ]
+      },
+      {
+        "metric": "CPU Cycles (Phase2Baseline), kC",
+        "average": 12504465.154,
+        "values": [
+          12737111.133,
+          12184144.598,
+          12592139.732
+        ]
+      },
+      {
+        "metric": "CPU Time (Phase2Baseline), s",
+        "average": 5.914,
+        "values": [
+          5.981294,
+          5.750097,
+          6.011223
+        ]
+      }
+    ],
+    "beforeRepeat": [
+      {
+        "test": "testLaunchPerformance",
+        "metric": "Duration (AppLaunch), s",
+        "average": 3.62,
+        "values": [
+          4.358581,
+          3.318201,
+          3.896277,
+          2.894518,
+          3.630928
+        ],
+        "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 11.03,
+        "values": [
+          11.175384,
+          10.695749,
+          11.217642
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Instructions Retired (Phase2Baseline), kI",
+        "average": 31996745.376,
+        "values": [
+          32423912.439,
+          31691311.341,
+          31875012.349
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.instructions_retired"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Memory Peak Physical (Phase2Baseline), kB",
+        "average": 83703.035,
+        "values": [
+          81545.808,
+          84789.84,
+          84773.456
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_peak"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Absolute Memory Physical (Phase2Baseline), kB",
+        "average": 78279.931,
+        "values": [
+          78137.936,
+          78187.088,
+          78514.768
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_absolute"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Memory Physical (Phase2Baseline), kB",
+        "average": -4997.12,
+        "values": [
+          -2605.056,
+          -6553.6,
+          -5832.704
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Cycles (Phase2Baseline), kC",
+        "average": 12451836.539,
+        "values": [
+          14112719.264,
+          11314757.015,
+          11928033.339
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.cycles"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Time (Phase2Baseline), s",
+        "average": 3.359,
+        "values": [
+          3.782283,
+          3.005125,
+          3.290513
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.time"
+      }
+    ],
+    "afterInitial": [
+      {
+        "test": "testLaunchPerformance",
+        "metric": "Duration (AppLaunch), s",
+        "average": 2.529,
+        "values": [
+          2.586969,
+          2.669248,
+          2.480673,
+          2.368868,
+          2.540702
+        ],
+        "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Cycles (Eunora), kC",
+        "average": 14423122.591,
+        "values": [
+          13909810.384,
+          15008304.247,
+          14351253.141
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 10.424,
+        "values": [
+          10.254288,
+          10.62496,
+          10.392271
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Physical (Eunora), kB",
+        "average": -2282.837,
+        "values": [
+          -2818.048,
+          -802.816,
+          -3227.648
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Peak Physical (Eunora), kB",
+        "average": 102053.211,
+        "values": [
+          101567.152,
+          101616.304,
+          102976.176
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Absolute Memory Physical (Eunora), kB",
+        "average": 96886.789,
+        "values": [
+          95439.536,
+          98339.504,
+          96881.328
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Instructions Retired (Eunora), kI",
+        "average": 36962732.374,
+        "values": [
+          36880888.619,
+          37217411.448,
+          36789897.054
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Time (Eunora), s",
+        "average": 3.781,
+        "values": [
+          3.663985,
+          3.907314,
+          3.771648
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+      }
+    ],
+    "afterFinal": [
+      {
+        "test": "testLaunchPerformance",
+        "metric": "Duration (AppLaunch), s",
+        "average": 4.743,
+        "values": [
+          4.828677,
+          4.481093,
+          4.876398,
+          4.887677,
+          4.643321
+        ],
+        "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Cycles (Eunora), kC",
+        "average": 8439649.344,
+        "values": [
+          8339747.437,
+          8533305.65,
+          8445894.946
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 9.776,
+        "values": [
+          9.739817,
+          9.797126,
+          9.790957
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Physical (Eunora), kB",
+        "average": 333.141,
+        "values": [
+          475.136,
+          540.672,
+          -16.384
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Peak Physical (Eunora), kB",
+        "average": 91785.904,
+        "values": [
+          91572.912,
+          92048.048,
+          91736.752
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Absolute Memory Physical (Eunora), kB",
+        "average": 89710.597,
+        "values": [
+          89508.528,
+          89885.36,
+          89737.904
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Instructions Retired (Eunora), kI",
+        "average": 22454125.628,
+        "values": [
+          22392857.011,
+          22305662.298,
+          22663857.576
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Time (Eunora), s",
+        "average": 3.97,
+        "values": [
+          3.919242,
+          4.026451,
+          3.964744
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+      }
+    ],
+    "firstInteractiveBefore": {
+      "method": "XCTest launch call to menu AX hittable, includes automation overhead",
+      "unit": "seconds",
+      "values": [
+        8.456912994384766,
+        8.636680006980896,
+        7.474614977836609
+      ]
+    },
+    "firstInteractiveAfter": {
+      "method": "XCTest launch call to menu AX hittable, includes automation overhead",
+      "unit": "seconds",
+      "values": [
+        10.363945007324219,
+        9.717343926429749,
+        9.949872970581055
+      ]
+    },
+    "unmeasured": [
+      "real-device cold start",
+      "isolated tab or screen transition latency",
+      "tap response latency",
+      "scroll FPS",
+      "animation FPS",
+      "CPU percentage"
+    ],
+    "hitches": "XCTHitchMetric returned no samples. xctrace Animation Hitches explicitly reported that Hitches is unsupported on iOS Simulator. FPS and hitch counts remain unmeasured.",
+    "interpretation": "Both baseline runs retained. Host/runtime variance is material; no unconditional improvement or 60fps claim.",
+    "beforeSameDay": [
+      {
+        "test": "testLaunchPerformance",
+        "metric": "Duration (AppLaunch), s",
+        "average": 4.392,
+        "values": [
+          4.456927,
+          4.372139,
+          4.411121,
+          4.324487,
+          4.397433
+        ],
+        "identifier": "com.apple.dt.XCTMetric_ApplicationLaunch-AppLaunch.duration"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 11.14,
+        "values": [
+          11.187295,
+          11.177055,
+          11.055209
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Instructions Retired (Phase2Baseline), kI",
+        "average": 30323771.392,
+        "values": [
+          30405547.035,
+          30333100.271,
+          30232666.871
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.instructions_retired"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Memory Peak Physical (Phase2Baseline), kB",
+        "average": 82026.405,
+        "values": [
+          79383.12,
+          82168.4,
+          84527.696
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_peak"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Absolute Memory Physical (Phase2Baseline), kB",
+        "average": 76947.365,
+        "values": [
+          77105.744,
+          77417.04,
+          76319.312
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical_absolute"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "Memory Physical (Phase2Baseline), kB",
+        "average": -4844.203,
+        "values": [
+          -1982.464,
+          -4390.912,
+          -8159.232
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-app.eunora.Phase2Baseline.physical"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Cycles (Phase2Baseline), kC",
+        "average": 9546198.829,
+        "values": [
+          9676202.289,
+          9582501.765,
+          9379892.434
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.cycles"
+      },
+      {
+        "test": "testPhase2BaselineInteractionMetrics",
+        "metric": "CPU Time (Phase2Baseline), s",
+        "average": 4.487,
+        "values": [
+          4.526765,
+          4.520787,
+          4.413411
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-app.eunora.Phase2Baseline.time"
+      }
+    ],
+    "afterSameDayRepeat": [
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Cycles (Eunora), kC",
+        "average": 8716060.244,
+        "values": [
+          8273446.259,
+          8404963.247,
+          9469771.227
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 9.624,
+        "values": [
+          9.646906,
+          9.676735,
+          9.547959
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Physical (Eunora), kB",
+        "average": 1507.328,
+        "values": [
+          507.904,
+          147.456,
+          3866.624
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Peak Physical (Eunora), kB",
+        "average": 89923.565,
+        "values": [
+          88607.384,
+          88738.456,
+          92424.856
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Absolute Memory Physical (Eunora), kB",
+        "average": 87908.333,
+        "values": [
+          86657.688,
+          86674.072,
+          90393.24
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Instructions Retired (Eunora), kI",
+        "average": 22595921.019,
+        "values": [
+          22447104.413,
+          22587985.292,
+          22752673.351
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Time (Eunora), s",
+        "average": 3.821,
+        "values": [
+          3.904945,
+          3.966171,
+          3.590941
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+      }
+    ],
+    "afterCacheFix": [
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Cycles (Eunora), kC",
+        "average": 13234583.199,
+        "values": [
+          13734748.331,
+          12545777.144,
+          13423224.122
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.cycles"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Clock Monotonic Time, s",
+        "average": 9.855,
+        "values": [
+          9.90307,
+          9.506886,
+          10.156111
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Clock.time.monotonic"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Physical (Eunora), kB",
+        "average": 633.515,
+        "values": [
+          1671.168,
+          -49.152,
+          278.528
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Memory Peak Physical (Eunora), kB",
+        "average": 93265.997,
+        "values": [
+          92982.008,
+          93457.144,
+          93358.84
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_peak"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "Absolute Memory Physical (Eunora), kB",
+        "average": 91228.92,
+        "values": [
+          91147.0,
+          91147.0,
+          91392.76
+        ],
+        "identifier": "com.apple.dt.XCTMetric_Memory-pudding.inoue.Eunora.physical_absolute"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Instructions Retired (Eunora), kI",
+        "average": 24507365.145,
+        "values": [
+          24484502.087,
+          24550865.202,
+          24486728.146
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.instructions_retired"
+      },
+      {
+        "test": "testPhase2PublicInteractionMetrics",
+        "metric": "CPU Time (Eunora), s",
+        "average": 3.602,
+        "values": [
+          3.729832,
+          3.387117,
+          3.688567
+        ],
+        "identifier": "com.apple.dt.XCTMetric_CPU-pudding.inoue.Eunora.time"
+      }
+    ],
+    "firstInteractiveBeforeSameDay": {
+      "method": "XCTest launch call to menu AX hittable, includes automation overhead",
+      "unit": "seconds",
+      "values": [
+        13.842640042304993,
+        8.834038019180298,
+        8.774493932723999
+      ]
+    },
+    "excludedRun": {
+      "file": "after-performance-concurrent-builds.json",
+      "reason": "Concurrent Debug/Release builds overlapped this run. Retained as raw evidence; excluded from before/after comparison."
+    },
+    "sameDayOrder": "Final after run → baseline rerun → final after repeat. Simulator remains warm; no reboot or data reset between these measurements.",
+    "instrumentsAttempt": "/private/tmp/eunora-phase2-animation-hitches.trace"
+  },
+  "api": {
+    "before": {
+      "physicalRequests": 4,
+      "cacheHits": 0,
+      "coalescedReads": 0,
+      "routes": {
+        "POST /rest/v1/rpc/letter_heart_counts": 1,
+        "GET /rest/v1/letters": 1,
+        "GET /rest/v1/daily_quests": 1,
+        "GET /rest/v1/rooms": 1
+      }
+    },
+    "after": {
+      "cacheHits": 0,
+      "routes": {
+        "POST /rest/v1/rpc/letter_heart_counts": 1,
+        "GET /rest/v1/bonus_challenges": 1,
+        "GET /rest/v1/rooms": 1,
+        "GET /rest/v1/daily_quests": 1,
+        "GET /rest/v1/announcements": 1,
+        "GET /rest/v1/letters": 1
+      },
+      "physicalRequests": 6,
+      "coalescedReads": 0
+    },
+    "newPublicReads": [
+      "bonus_challenges",
+      "announcements"
+    ],
+    "security": "No tokens, query strings or bodies in counters. No database/backend deployment. Authentication guards and existing profile paths preserved.",
+    "beforeSameDay": {
+      "cacheHits": 0,
+      "routes": {
+        "GET /rest/v1/daily_quests": 1,
+        "GET /rest/v1/rooms": 1,
+        "POST /rest/v1/rpc/letter_heart_counts": 1,
+        "GET /rest/v1/letters": 1
+      },
+      "coalescedReads": 0,
+      "physicalRequests": 4
+    }
+  },
+  "knownDifferences": [
+    "Native 44pt interaction targets, Safe Area, selectable text and OS form pickers are intentional iOS adaptations.",
+    "Web reference has a global fixed header while isolated component captures do not. Web anchor positions can leave residual 20–40px offsets.",
+    "Random stars, fish/waves, public messages/counts and random quests can differ between captures.",
+    "Some Lighthouse panel spacing/backdrop blur, footer blur, heading letter-spacing reveal and CJK fallback are not certified identical.",
+    "Crew public preview omits the source regional contact-number sentence and retains a Lighthouse route.",
+    "Small-screen letter body is height-capped for Safe Area; long text / largest Dynamic Type is not exhaustively verified.",
+    "Decor behind blocking modals is paused to avoid unnecessary work. This differs from the live Web background.",
+    "Individual card/footer backdrop blur, heading letter-spacing reveal and complete long-section scroll coverage are not fully reproduced or certified."
+  ],
+  "unverified": [
+    "Authenticated screens: no test account supplied.",
+    "Signup/reset public forms implemented; production account creation and recovery writes remain unavailable/unverified.",
+    "Private notebook, posts, hearts, profile/account updates and persistence across real authenticated sessions are not certified.",
+    "Old six-tab app data resides in another bundle; cross-bundle migration is not implemented.",
+    "Release real-device Instruments, 60fps and all Dynamic Type sizes remain unmeasured."
+  ],
+  "documentation": [
+    "../../docs/WEB_SYNC.md",
+    "../../docs/QA_RESULTS.md"
+  ],
+  "normalInstallation": {
+    "checkedAtUTC": "2026-12-31T01:15:18.204736+00:00",
+    "device": "49643DA5-C42D-4AFB-861B-F57102204301",
+    "bundle": "pudding.inoue.Eunora",
+    "root": "NativeWebVoyage",
+    "phase": "2",
+    "legacyBundle": "devplaceholder.N1JM2UN4.Eunora-ios",
+    "legacyDataContainerUnchanged": true,
+    "launchArguments": [],
+    "launchResult": "pudding.inoue.Eunora: 9224",
+    "testPluginsIncluded": false,
+    "note": "Container UUID changed during update; the persistent store predates this update (creation and modification 2026-12-23). The separate legacy bundle container is unchanged. Item schema is unchanged. No uninstall/reset. Pre-update row count was not captured and authenticated data preservation is not certified; cross-bundle migration is not implemented.",
+    "storeBirthDateUTC": "2026-12-23T08:22:59.839697+00:00",
+    "storePredatesUpdate": true,
+    "dataContainerPathUnchanged": false,
+    "itemRowsObservedAfterInstall": 0,
+    "storeLastModifiedUTC": "2026-12-23T08:22:59.847732+00:00"
+  },
+  "builds": {
+    "debugSimulator": {
+      "log": "/private/tmp/eunora-phase2-debug-complete.log",
+      "succeeded": true
+    },
+    "releaseSimulatorShipping": {
+      "log": "/private/tmp/eunora-phase2-shipping-complete.log",
+      "succeeded": true
+    },
+    "releaseIPhoneUnsigned": {
+      "log": "/private/tmp/eunora-phase2-device-complete.log",
+      "succeeded": true
+    }
+  },
+  "workingTree": {
+    "baseCommit": "65d74785456c8df3845f799bd638eb57231f563f",
+    "appSwiftFingerprintSHA256": "71fb215297389d7ce56adf1c7eab062bbd807dab343c387062bf62dfa4b9feea",
+    "phase2Uncommitted": false,
+    "note": "Phase2 is committed; raw captures are kept locally and excluded from the published branch. See artifactStorage."
+  },
+  "artifactStorage": {
+    "versioned": "Application code, reports, 1x JPEG previews, diff PNGs, compact comparison and CFR videos.",
+    "localOnly": "Full-resolution web/ios-before/ios-after PNG captures (except normal launch evidence), motion PNG captures and raw MP4 recordings.",
+    "preservation": "Local files retained; original unpushed commit preserved at backup/eunora-push-before-cleanup-997dfd5."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "method" : "XCTest launch call to menu AX hittable, includes automation overhead",
+  "unit" : "seconds",
+  "values" : [
+    10.363945007324219,
+    9.7173439264297485,
+    9.9498729705810547
+  ]
+}

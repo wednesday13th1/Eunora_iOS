@@ -1,0 +1,2956 @@
+[
+  {
+    "capturedAt" : "2026-12-28T05:15:01.063Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 375,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 667,
+          "width" : 375,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 327,
+          "x" : 24,
+          "y" : 158
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2762.890625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 667
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 937.34002685546875
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3898.65625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 3429.890625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.559814453125,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 3723.904052734375
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1708.53125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 7328.546875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 327,
+          "x" : 24,
+          "y" : 7509.546875
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 1644.09375,
+          "width" : 375,
+          "x" : 0,
+          "y" : 9037.078125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 51.78125,
+          "y" : 9331.359375
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 914.78125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 10681.171875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 327,
+          "x" : 24,
+          "y" : 10838.3720703125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2289.578125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 11595.953125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 67.1875,
+          "width" : 327,
+          "x" : 24,
+          "y" : 11753.1533203125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 547.3125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 13885.53125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1152.25,
+          "width" : 375,
+          "x" : 0,
+          "y" : 14432.84375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2837.78125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 15585.09375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 15877.87890625
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 675.40625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 18422.875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 327,
+          "x" : 24,
+          "y" : 18649.875
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 375,
+      "dpr" : 3,
+      "height" : 667,
+      "width" : 375
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:15:40.377Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 375,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 812,
+          "width" : 375,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 327,
+          "x" : 24,
+          "y" : 230.5
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2762.890625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 812
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 1082.3399658203125
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3898.65625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 3574.890625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.559814453125,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 3868.904052734375
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1708.53125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 7473.546875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 327,
+          "x" : 24,
+          "y" : 7654.546875
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 1977.59375,
+          "width" : 375,
+          "x" : 0,
+          "y" : 9182.078125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 51.78125,
+          "y" : 9548.859375
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 914.78125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 11159.671875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 327,
+          "x" : 24,
+          "y" : 11316.8720703125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2289.578125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 12074.453125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 67.1875,
+          "width" : 327,
+          "x" : 24,
+          "y" : 12231.6533203125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 547.3125,
+          "width" : 375,
+          "x" : 0,
+          "y" : 14364.03125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1152.25,
+          "width" : 375,
+          "x" : 0,
+          "y" : 14911.34375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2432.84375,
+          "width" : 375,
+          "x" : 0,
+          "y" : 16063.59375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 313.91998291015625,
+          "x" : 30.540000915527344,
+          "y" : 16348.2861328125
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 675.40625,
+          "width" : 375,
+          "x" : 0,
+          "y" : 18496.4375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 327,
+          "x" : 24,
+          "y" : 18723.4375
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 375,
+      "dpr" : 3,
+      "height" : 812,
+      "width" : 375
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:16:20.956Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 390,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 843.984375,
+          "width" : 390,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 342,
+          "x" : 24,
+          "y" : 246.484375
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2762.890625,
+          "width" : 390,
+          "x" : 0,
+          "y" : 843.984375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 328.32000732421875,
+          "x" : 30.840000152587891,
+          "y" : 1114.3243408203125
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3814.65625,
+          "width" : 390,
+          "x" : 0,
+          "y" : 3606.875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.56005859375,
+          "width" : 328.32000732421875,
+          "x" : 30.840000152587891,
+          "y" : 3899.208251953125
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1687.53125,
+          "width" : 390,
+          "x" : 0,
+          "y" : 7421.53125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 342,
+          "x" : 24,
+          "y" : 7602.53125
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 2051.1875,
+          "width" : 390,
+          "x" : 0,
+          "y" : 9109.0625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 59.28125,
+          "y" : 9491.828125
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 914.78125,
+          "width" : 390,
+          "x" : 0,
+          "y" : 11160.25
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 342,
+          "x" : 24,
+          "y" : 11317.4501953125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2127.625,
+          "width" : 390,
+          "x" : 0,
+          "y" : 12075.03125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 67.1875,
+          "width" : 342,
+          "x" : 24,
+          "y" : 12232.2314453125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 524.21875,
+          "width" : 390,
+          "x" : 0,
+          "y" : 14202.65625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1152.25,
+          "width" : 390,
+          "x" : 0,
+          "y" : 14726.875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2408.34375,
+          "width" : 390,
+          "x" : 0,
+          "y" : 15879.125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 328.32000732421875,
+          "x" : 30.840000152587891,
+          "y" : 16163.3232421875
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 675.40625,
+          "width" : 390,
+          "x" : 0,
+          "y" : 18287.46875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 342,
+          "x" : 24,
+          "y" : 18514.46875
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 390,
+      "dpr" : 3,
+      "height" : 844,
+      "width" : 390
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:17:01.580Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 393,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 852,
+          "width" : 393,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 345,
+          "x" : 24,
+          "y" : 250.5
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2762.890625,
+          "width" : 393,
+          "x" : 0,
+          "y" : 852
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 331.20001220703125,
+          "x" : 30.899999618530273,
+          "y" : 1122.3399658203125
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3814.65625,
+          "width" : 393,
+          "x" : 0,
+          "y" : 3614.890625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.56005859375,
+          "width" : 331.20001220703125,
+          "x" : 30.899999618530273,
+          "y" : 3907.223876953125
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1687.53125,
+          "width" : 393,
+          "x" : 0,
+          "y" : 7429.546875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 345,
+          "x" : 24,
+          "y" : 7610.546875
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 2069.59375,
+          "width" : 393,
+          "x" : 0,
+          "y" : 9117.078125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 60.78125,
+          "y" : 9503.859375
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 914.78125,
+          "width" : 393,
+          "x" : 0,
+          "y" : 11186.671875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 345,
+          "x" : 24,
+          "y" : 11343.8720703125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2128.9375,
+          "width" : 393,
+          "x" : 0,
+          "y" : 12101.453125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 67.1875,
+          "width" : 345,
+          "x" : 24,
+          "y" : 12258.6533203125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 524.21875,
+          "width" : 393,
+          "x" : 0,
+          "y" : 14230.390625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1152.25,
+          "width" : 393,
+          "x" : 0,
+          "y" : 14754.609375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2383.84375,
+          "width" : 393,
+          "x" : 0,
+          "y" : 15906.859375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 331.20001220703125,
+          "x" : 30.899999618530273,
+          "y" : 16190.5712890625
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 606.25,
+          "width" : 393,
+          "x" : 0,
+          "y" : 18290.703125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 345,
+          "x" : 24,
+          "y" : 18517.703125
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 393,
+      "dpr" : 3,
+      "height" : 852,
+      "width" : 393
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:17:41.371Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 402,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 874,
+          "width" : 402,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 354,
+          "x" : 24,
+          "y" : 261.5
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2735.703125,
+          "width" : 402,
+          "x" : 0,
+          "y" : 874
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 339.84002685546875,
+          "x" : 31.079999923706055,
+          "y" : 1143.7933349609375
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3793.65625,
+          "width" : 402,
+          "x" : 0,
+          "y" : 3609.703125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.56005859375,
+          "width" : 339.84002685546875,
+          "x" : 31.079999923706055,
+          "y" : 3901.616455078125
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1687.53125,
+          "width" : 402,
+          "x" : 0,
+          "y" : 7403.359375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 354,
+          "x" : 24,
+          "y" : 7584.359375
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 2120.1875,
+          "width" : 402,
+          "x" : 0,
+          "y" : 9090.890625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 65.28125,
+          "y" : 9488.671875
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 914.78125,
+          "width" : 402,
+          "x" : 0,
+          "y" : 11211.078125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 354,
+          "x" : 24,
+          "y" : 11368.2783203125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2113.34375,
+          "width" : 402,
+          "x" : 0,
+          "y" : 12125.859375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 67.1875,
+          "width" : 354,
+          "x" : 24,
+          "y" : 12283.0595703125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 524.21875,
+          "width" : 402,
+          "x" : 0,
+          "y" : 14239.203125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1129.15625,
+          "width" : 402,
+          "x" : 0,
+          "y" : 14763.421875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2334.84375,
+          "width" : 402,
+          "x" : 0,
+          "y" : 15892.578125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 339.84002685546875,
+          "x" : 31.079999923706055,
+          "y" : 16175.310546875
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 606.25,
+          "width" : 402,
+          "x" : 0,
+          "y" : 18227.421875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 354,
+          "x" : 24,
+          "y" : 18454.421875
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 402,
+      "dpr" : 3,
+      "height" : 874,
+      "width" : 402
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:18:21.587Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 430,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 932,
+          "width" : 430,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 382,
+          "x" : 24,
+          "y" : 306.25
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2694.5625,
+          "width" : 430,
+          "x" : 0,
+          "y" : 932
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 69.1199951171875,
+          "width" : 366.719970703125,
+          "x" : 31.639999389648438,
+          "y" : 1200.973388671875
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3733.65625,
+          "width" : 430,
+          "x" : 0,
+          "y" : 3626.5625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.56005859375,
+          "width" : 366.719970703125,
+          "x" : 31.639999389648438,
+          "y" : 3917.27587890625
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1627.34375,
+          "width" : 430,
+          "x" : 0,
+          "y" : 7360.21875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 382,
+          "x" : 24,
+          "y" : 7541.21875
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 2253.59375,
+          "width" : 430,
+          "x" : 0,
+          "y" : 8987.5625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 79.28125,
+          "y" : 9414.34375
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 895.59375,
+          "width" : 430,
+          "x" : 0,
+          "y" : 11241.15625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 382,
+          "x" : 24,
+          "y" : 11398.3564453125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2052.9375,
+          "width" : 430,
+          "x" : 0,
+          "y" : 12136.75
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 382,
+          "x" : 24,
+          "y" : 12293.9501953125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 524.21875,
+          "width" : 430,
+          "x" : 0,
+          "y" : 14189.6875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1106.0625,
+          "width" : 430,
+          "x" : 0,
+          "y" : 14713.90625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2212.09375,
+          "width" : 430,
+          "x" : 0,
+          "y" : 15819.96875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 366.719970703125,
+          "x" : 31.639999389648438,
+          "y" : 16100.2412109375
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 606.25,
+          "width" : 430,
+          "x" : 0,
+          "y" : 18032.0625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 382,
+          "x" : 24,
+          "y" : 18259.0625
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 430,
+      "dpr" : 3,
+      "height" : 932,
+      "width" : 430
+    }
+  },
+  {
+    "capturedAt" : "2026-12-28T05:19:02.089Z",
+    "colors" : {
+      "foam" : "#dfeaeb",
+      "gold" : "#c49a42",
+      "muted" : "#6a8a98",
+      "navy" : "#2c4a5c",
+      "sand" : "#e0d8d0",
+      "sky" : "#c6dded",
+      "steel" : "#9ab3ca"
+    },
+    "elements" : [
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "10px 12px",
+        "rect" : {
+          "height" : 58,
+          "width" : 440,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "NAV",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(168, 200, 221) 24%, rgb(184, 206, 221) 52%, rgb(198, 221, 237) 76%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "hero",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 956,
+          "width" : 440,
+          "x" : 0,
+          "y" : 0
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(255, 255, 255)",
+        "font" : "300 40px \/ 46px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "normal",
+        "lineHeight" : "46px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 92,
+          "width" : 392,
+          "x" : 24,
+          "y" : 318.25
+        },
+        "tag" : "H1",
+        "text" : "Chart your course to brighter waters."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 55%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "destination",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 1736.0625,
+          "width" : 440,
+          "x" : 0,
+          "y" : 956
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.5599365234375,
+          "width" : 376.32000732421875,
+          "x" : 31.840000152587891,
+          "y" : 1205.800048828125
+        },
+        "tag" : "H2",
+        "text" : "Choose your destination"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 50%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "quests",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 3712.65625,
+          "width" : 440,
+          "x" : 0,
+          "y" : 2692.0625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 34.559814453125,
+          "width" : 376.32000732421875,
+          "x" : 31.840000152587891,
+          "y" : 2982.35595703125
+        },
+        "tag" : "H2",
+        "text" : "Daily Voyage Tasks"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(219, 222, 217) 0%, rgb(198, 221, 237) 45%, rgb(218, 222, 217) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "storm",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 1627.34375,
+          "width" : 440,
+          "x" : 0,
+          "y" : 6404.71875
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(90, 122, 146)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 144,
+          "width" : 392,
+          "x" : 24,
+          "y" : 6585.71875
+        },
+        "tag" : "H2",
+        "text" : "Your dream shore is waiting.And it's a beautiful place to be."
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(198, 221, 237) 45%, rgb(154, 179, 202) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "letters",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "0px 24px 110px",
+        "rect" : {
+          "height" : 2308.796875,
+          "width" : 440,
+          "x" : 0,
+          "y" : 8032.0625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 36,
+          "width" : 271.421875,
+          "x" : 84.28125,
+          "y" : 8470.84375
+        },
+        "tag" : "H2",
+        "text" : "Letters in Bottles"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(224, 216, 208) 45%, rgb(223, 234, 235) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "chat",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 895.59375,
+          "width" : 440,
+          "x" : 0,
+          "y" : 10340.859375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 392,
+          "x" : 24,
+          "y" : 10498.0595703125
+        },
+        "tag" : "H2",
+        "text" : "Find your crew"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(242, 237, 232) 50%, rgb(237, 232, 226) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "sailor",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 130px",
+        "rect" : {
+          "height" : 2037.78125,
+          "width" : 440,
+          "x" : 0,
+          "y" : 11236.453125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 33.59375,
+          "width" : 392,
+          "x" : 24,
+          "y" : 11393.6533203125
+        },
+        "tag" : "H2",
+        "text" : "Customize Your Journey"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(230, 237, 239) 50%, rgb(198, 221, 237) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "notebook",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 150px",
+        "rect" : {
+          "height" : 524.21875,
+          "width" : 440,
+          "x" : 0,
+          "y" : 13274.234375
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(248, 243, 238) 0%, rgb(243, 236, 228) 60%, rgb(233, 228, 220) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "feedback",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "90px 24px 140px",
+        "rect" : {
+          "height" : 1106.0625,
+          "width" : 440,
+          "x" : 0,
+          "y" : 13798.453125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(223, 234, 235) 0%, rgb(224, 216, 208) 50%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "lighthouse",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "120px 24px",
+        "rect" : {
+          "height" : 2183.296875,
+          "width" : 440,
+          "x" : 0,
+          "y" : 14904.515625
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "28px \/ 33.599998px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.52px",
+        "lineHeight" : "33.599998px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 32.25,
+          "width" : 376.32000732421875,
+          "x" : 31.840000152587891,
+          "y" : 15184.2138671875
+        },
+        "tag" : "H2",
+        "text" : "The Lighthouse"
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) linear-gradient(rgb(154, 179, 202) 0%, rgb(198, 221, 237) 35%, rgb(223, 234, 235) 70%, rgb(248, 243, 238) 100%) repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "16px \/ 24px Quicksand, sans-serif",
+        "id" : "shore",
+        "letterSpacing" : "normal",
+        "lineHeight" : "24px",
+        "padding" : "100px 24px 80px",
+        "rect" : {
+          "height" : 606.25,
+          "width" : 440,
+          "x" : 0,
+          "y" : 17087.8125
+        },
+        "tag" : "SECTION",
+        "text" : null
+      },
+      {
+        "background" : "rgba(0, 0, 0, 0) none repeat scroll 0% 0% \/ auto padding-box border-box",
+        "borderRadius" : "0px",
+        "boxShadow" : "none",
+        "color" : "rgb(44, 74, 92)",
+        "font" : "30px \/ 36px Playfair Display, Hiragino Mincho ProN, Noto Serif JP, Songti SC, Noto Serif SC, Noto Serif KR, serif",
+        "id" : "",
+        "letterSpacing" : "2.7px",
+        "lineHeight" : "36px",
+        "padding" : "0px",
+        "rect" : {
+          "height" : 108,
+          "width" : 392,
+          "x" : 24,
+          "y" : 17314.8125
+        },
+        "tag" : "H2",
+        "text" : "There's a bright and beautiful place waiting for you."
+      }
+    ],
+    "scripts" : [
+      "https:\/\/eunora-frontend.edococo4.workers.dev\/assets\/index-CkGugulA.js"
+    ],
+    "viewport" : {
+      "clientWidth" : 440,
+      "dpr" : 3,
+      "height" : 956,
+      "width" : 440
+    }
+  }
+]

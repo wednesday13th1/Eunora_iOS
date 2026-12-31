@@ -11,6 +11,7 @@ import SwiftData
 @main
 struct EunoraApp: App {
     init() { EunoraTheme.registerFonts() }
+    @Environment(\.scenePhase) private var scenePhase
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,
@@ -29,5 +30,14 @@ struct EunoraApp: App {
             ContentView()
         }
         .modelContainer(sharedModelContainer)
+        .onChange(of:scenePhase) { _,phase in
+            guard phase != .active,ProcessInfo.processInfo.arguments.contains("--export-parity-metrics") else { return }
+            Task {
+                let metrics=await EunoraService.shared.diagnosticsSnapshot()
+                if let data=try? JSONEncoder().encode(metrics),let directory=FileManager.default.urls(for:.documentDirectory,in:.userDomainMask).first {
+                    try? data.write(to:directory.appendingPathComponent("eunora-parity-client-metrics.json"),options:.atomic)
+                }
+            }
+        }
     }
 }

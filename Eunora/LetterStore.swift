@@ -24,7 +24,7 @@ import Observation
             let colors=["#4e7d70","#3d6878","#4a6875","#7d6040","#3d6880","#4a5878"]
             let community=rows.enumerated().map { index,row in
                 let first=row.body.components(separatedBy:CharacterSet(charactersIn:".!?\n")).first?.trimmingCharacters(in:.whitespaces) ?? ""
-                return WebLetter(id:1000+row.id,name:row.profiles?.sailor_name ?? "A sailor",preview:String(first.prefix(48))+"…",glassColor:colors[index%6],text:row.body,translations:row.translations)
+                return WebLetter(id:1000+row.id,name:row.profiles?.sailor_name ?? "A sailor",preview:String(first.prefix(48))+"…",glassColor:colors[index%6],text:row.body,translations:row.translations,floatDelay:Double(index%6)*0.3)
             }
             letters=WebLetter.bundled+community
             featured=Array(community.prefix(2))+(WebLetter.bundled+Array(community.dropFirst(2))).shuffled()

@@ -1,5 +1,7 @@
 # Eunora Web → iOS 同期記録
 
+**最新の同期作業は末尾の「Phase 2 — 2026-12-28」を参照。先行する12月27日の記述は履歴です。** 全画面・認証後・実機性能の完全一致を認定した状態ではありません。
+
 ## 状態
 
 2026-12-23 に開始し、2026-12-27 に最新版を再取得した同期作業。**公開・未ログイン部分の実装を進めた段階であり、全機能の同期完了・リリース承認ではない。**
@@ -238,3 +240,98 @@ RLS の回避、管理者 API の呼出、個人情報の取得は行ってい�
 8. Debug / Release ビルド、ユニット／UIテストを実施し、`QA_RESULTS.md` を更新する。
 9. 7サイズ、同一言語・データ・操作状態の Web / iOS 画像を比較する。欠落演出も埋める。
 10. 同じ Release 実機・OS・データ・操作で Instruments の測定を行い、測定条件・生データ・差分を記録する。
+
+## Phase 2 — 2026-12-28 の実装・再検証
+
+### 録画の下部タブバーと実行プロジェクト
+
+ユーザー提供の30.143秒の録画を確認した。Xcodeで実際に実行されていたのは、この作業ツリーとは別の `/Users/kii/Documents/Eunora_ios/Eunora_ios.xcodeproj`、Scheme `Eunora_ios` だった。そのアプリは `MyApp → ContentView → RootTabView` とオンボーディングを持ち、録画の6タブ構成と一致する。
+
+| 対象 | この作業ツリー | 録画のプロジェクト |
+|---|---|---|
+| Project | `/Users/kii/Desktop/Eunora/Eunora.xcodeproj` | `/Users/kii/Documents/Eunora_ios/Eunora_ios.xcodeproj` |
+| Scheme / Target | `Eunora` | `Eunora_ios` |
+| Bundle ID | `pudding.inoue.Eunora` | `devplaceholder.N1JM2UN4.Eunora-ios` |
+| 通常ルート | `EunoraApp → ContentView`、上部メニュー＋長いScrollView | `MyApp → ContentView → RootTabView` |
+| データ | 元のSwiftData `Item`を維持 | 別Bundleの既存データを保持、移行・削除はしていない |
+
+現在のブランチは `codex/eunora-web-sync`、Phase 2開始時HEADは `65d74785456c8df3845f799bd638eb57231f563f`。`origin/main` の `6ff32f9` は別の履歴であり、作業ツリーをmainへresetしたり、別プロジェクトを上書きしたりしていない。旧アプリのアンインストール、Simulator初期化、データベース変更は行っていない。
+
+共有Scheme `Eunora.xcscheme` の通常Launchには `--ui-testing` を設定していない。テスト引数はアカウント自動復元の抑止にのみ使用し、ルートの分岐には使わない。`configuration/AppInfo.plist` に `EunoraUIRoot=NativeWebVoyage`、`EunoraSyncPhase=2` を埋め込み、実際の成果物も検証する。ローカルの `Configuration/Eunora.xcconfig`、`Eunora-Private.xcconfig`、`Eunora-Info.plist`、`service.json` はgitignore対象。
+
+### モバイル幅とフォントの再照合
+
+前回の369px/321pxという値はデスクトップブラウザのスクロールバー予約幅を含む。iOS WebKitのモバイル表示では、375px viewportの `documentElement.clientWidth` も375px、Heroの有効幅は327pxだった。全画面へ6ptの余白を加える変更は行っていない。
+
+`qa/visual-parity/font-audit.json` に自己ホストWOFF2とネイティブTTFの照合結果を保存。Playfair Display 1.203は229共通コードポイントでadvance/bearing差0。Quicksand 3.006は228共通コードポイント、400/500/600/700の差はそれぞれ3/3/1/0件（主にLatin拡張のbearing丸め）。ASCIIの幅は一致。300のメニュー記号用フォントはWebの名前付き可変フォントインスタンスから出力し、共通glyph metrics差0。CJKフォールバックの完全一致を証明した結果ではない。
+
+| Web | iOS反映 | ファイル |
+|---|---|---|
+| CSS line-height / tracking / roman＋italic | Core Textの行ボックスと文字幅、行間外の斜体描画を保持 | `WebText.swift` |
+| 選択可能な手紙・規約本文 | 余分なinsetを除いたUITextView、固定line-height | `SelectableWebText.swift`, `InformationView.swift` |
+| H1 40/46、Hero本文18/31.5 | 375×667でH1 y=158/h=92、本文 y=274/h=189 | `VoyageViews.swift` |
+| 135deg primary gradient | アスペクト比で角度が変わらない勾配座標 | `EunoraTheme.swift` |
+| 各波SVGは幅200%、viewBox 1200×80 | SVG固有の縦横比とWebの縦並びを保持 | `VoyageViews.swift` |
+| object-fit:cover / 明示幅高 | fit・cover・stretchを区別し、coverのデコード解像度も算出 | `WebArtwork.swift` |
+| flex-wrapの自然幅ピル | 同幅グリッドから自然幅で折返し | `WebFlowLayout.swift`, `SailorView.swift`, `LighthouseView.swift` |
+
+### 画面・演出の追加修正
+
+| 対象 | 主な変更 |
+|---|---|
+| 入口・Home | Heroの高さ・中央位置・改行、Introのアンカー4パスと1700ms＋1700ms、Heroだけをマスク |
+| Header / Menu / Footer | モバイル表示条件、スクロール背景、現在グループ展開、選択リンク、言語、セクションリンク、44ptタップ領域 |
+| Scroll effects | 船のspring（mass .6/stiffness70/damping24）、wake、クラゲ、雲、海草・珊瑚・泡のCSS easing |
+| Destination / Quests | 見出し・余白、visitor note、ランク・バッジ、カテゴリ色・アイコン・ボタン、初期化保持 |
+| Gumball | 15球の座標・各球の遅延・.32秒の揺れ、1.2秒回転、1300ms後の排出と750ms移動、開封の星とトロフィー |
+| Letters | コルクの座標・650ms・420msで除去、カード全体の500ms揺れ、1420ms後の表示、900msの3D展開、980ms＋100ms後から800ms本文表示 |
+| Sailor / Cabin | 共通160×195・460×200レイヤーを維持、プレビュー枠・自然幅カテゴリ・家具行・ランク・報酬リスト |
+| Storm / Notebook / Comments / Shore | ソース固有の左揃え・カード・背景・画像比率・余白、公開モバイルに存在する雲・太陽・魚・波 |
+| Lighthouse | 左揃えの導入、折返しタブ、URGENT、家族ガイド、学習とResourcesの展開状態を分離 |
+| Auth / Announcements | 公開Signup・月年の年齢条件・同意欄・復旧フォーム、公開announcementの読み取り・非表示 |
+
+各画面の色・サイズはソース固有値を使用。汎用SF Symbolsへの置換やネイティブをWebViewへ置き換える変更はない。テスト内のWKWebViewは公開Webを同じWebKitと論理寸法で比較するためだけに使う。
+
+### 追加の読み取りAPI
+
+| Frontend | iOS | 条件 |
+|---|---|---|
+| `bonus_challenges.select(id,body,translations).eq(active,true).order(id)` | GET `/rest/v1/bonus_challenges?select=id,body,translations&active=eq.true&order=id.asc` | 公開、既存GETキャッシュ・キャンセルを使用、空/エラーは組込リスト |
+| `announcements.select(id,message,kind).order(created_at desc).limit(1)` | 同一Data API GET | アプリactive時のみ120秒周期、セッション内で閉じたIDを保持 |
+
+新規登録・復旧の**公開フォームUIは実装**したが、本番のアカウント作成・復旧コード更新は検証環境がないため実行していない。入力検証後もWeb利用を案内し、未確認の本番更新を成功扱いしない。ログイン・プロフィール・衣装保存の既存コードと認証ガードは維持。認証後のNotebook、投稿、年齢更新、ハート書き込みなどの未実装・未検証項目は、上記の旧記録から解決したと扱わない。
+
+### 再現手順と証跡の読み方
+
+- 再取得したデフォルトブランチ: Frontend `1cd7601729a81941ea50bc3448c2dc7a09b9656b`、Backend `3914ba2503a7fba6ca9f232980f448e5dbd63e3a`。公開サイトの実ブラウザ再確認は2026-12-28 08:57–08:58 UTC。公開JS `index-CkGugulA.js` / CSS `index-D0iJANtE.css`。今回確認した公開範囲で新しいバンドルへの切替は観測していない。
+- Safe Area下へのメニュー移動は、各セクションの安定したcontent座標と `ScrollPosition` に修正。ヘッダー直下まで見出しが入ることをUIテストで検証。
+- StickyのCSS `brightness(k)` は `contrast(k)` と `brightness((k-1)/2)` の組合せに修正。被覆率に応じた角丸・縮小・暗転を保持し、入ってくるセクションの上角と影を分離。
+- Crewの矢印が横長カード列のintrinsic幅に押し出される問題を修正。固定viewportへのoverlayとし、移動後の選択状態も保持。
+- Core Textのフォント・typesetter・行レイアウトをキャッシュ。画面外の文字のbitmap内容だけを解放し、再表示時に再描画。sticky中は親の可視状態を使い文字を保持する。往復スクロールの63状態を再撮影。フォント登録も一度に限定。
+- 手紙の紙の角はCSSの%/px混在を再現し、罫線は下端基準。Sourceの見出しテンプレートをローカライズ。装飾タイマーは表示状態・scene・Reduce Motionで停止条件を保持。
+- 公開Crewプレビューの安全案内はSourceの前後の文とLighthouse導線を使用し、Sourceの地域固有連絡先の直書きは省略している。これは残る文面差分であり、完全なコピー一致ではない。
+- 公開Web自身のページ内移動でも停止時のセクション原点に20–40px程度の差が出る状態を観測。撮影時のscrollY、DOM rect、transformをJSONへ保存し、セクション画像の差を全てiOSの余白誤差とは判定しない。
+
+- `scripts/audit-web-fonts.py FRONTEND_CHECKOUT qa/visual-parity/font-audit.json` でフォントのmetricsを比較。
+- `scripts/instantiate-web-light-font.py FRONTEND_CHECKOUT` で300インスタンスを再生成。
+- `scripts/sync-web-assets.cjs` は次回同期時に `NEXT_REWARDS` も取り込む。
+- `VisualParityCaptureTests` は `PARITY_CAPTURE` を指定したときだけ実行する。接続済みUIWindow内の子HostingControllerを指定論理寸法に固定し、端末本来のSafe Areaによる撮影寸法のずれを防ぐ。
+- Web/ネイティブのコンポーネント比較画像は、通常アプリ全体のSafe Area付き画面と同一ではない。ヘッダー、OSのコントロール、動的データ、ランダムな装飾やアニメーション位相を、無条件のピクセル一致判定へ含めない。
+- 詳細な成功結果・測定値・残る差分は `QA_RESULTS.md` と `qa/visual-parity/report.json` を参照。画像取得成功だけで2pt・50ms・60fpsの達成を認定しない。
+
+### 2026-12-31 最終確認の追記
+
+- 中断後に両リポジトリのorigin HEADを再取得。Frontend/Backendとも上記SHAから変更なし。公開サイトは2026-12-31 00:36:49 UTCに実ブラウザの375×667表示で開き、メニューを操作し、同じJS/CSSバンドルであることを確認した。
+- Introの録画で遅延した暗黙アニメーションの初期値が失われる状態を発見。`IntroOverlay`を短時間の`TimelineView`による明示サンプリングへ変更。初回レイアウト後に開始し、アンカー4パス、文字ごとの遅延・移動・blur、サブタイトル、1700ms後の拡大をSourceの値で描画する。64×72へのviewBox拡大に伴うstrokeは4pt。通常Release・引数なしの録画で文字の表示を確認した。
+- `EunoraTheme.letterBackdropBlur=12`、`dialogBackdropBlur=6` を追加。手紙・棚・情報表示の背景側へSourceのぼかしを適用。新しいシステムのガラス素材や色味を加えていない。モーダル背後の装飾を一時停止する点はWebとの差として残る。
+- Signupの月年表示をSource寸法のラベル＋iOS選択メニューへ変更し、375ptで「Month」が折り返される問題を修正。
+- 最終コードで24テスト成功（21回帰＋初回操作可能時間・公開操作計測・実操作録画の3件）。撮影位置を改善した録画と同操作再測定の追加2テストも成功。7サイズの行ボックス/コンポーネント画像は直前の25テスト成功runから保持する。詳細はQA記録とreport.json。
+- Debug Simulator、通常Release Simulator、署名なしarm64 iPhone Releaseが成功。製品の通常Releaseにテストプラグインは含まない。iPhone 17 Simulatorへ通常起動し、`NativeWebVoyage` / Phase 2を確認。Xcode GUIの再取得はタイムアウトしたため、12/31のGUI実行先の再確認は未完了。開く対象はこのDesktopプロジェクト、Scheme `Eunora`。
+- 更新対象のデータコンテナUUIDはインストール時に変化した。SQLiteストアの作成・更新日時は2026-12-23の既存値、観測したItem件数は0。更新前件数のスナップショットはなく全内容一致の証明ではない。旧6タブBundleのコンテナは同一パスで残る。どちらもアンインストールや初期化はしていない。Bundle間移行は未実装。
+- `scripts/record-parity-test.py` は指定テストだけをsimctl録画し、開始・終了時刻を保存する。`build-motion-review.py` は実録画から比較クリップを生成する。区間内の速度変更は行わず、同期方法・区間・背景暗転の観測値をJSONに記録する。
+- `build-parity-review.py`、`compare-hero-geometry.py`、`write-parity-report.py` でギャラリー、行ボックス比較、機械可読レポートを再生成できる。撮影用コードは`PARITY_CAPTURE`があるテストターゲットのみ。
+- Phase 2の変更は作業ツリーに保持しており、追加のcommit/pushは行っていない。前回のPhase 1 commit/pushは `65d7478`。
+
+### Push時の大容量成果物の扱い
+
+Phase 2の最初の未公開コミットには約1.6GiBのQA成果物と100MiB超の生録画が含まれ、HTTPS pushがHTTP 408で切断された。修正前のコミット997dfd5はローカルの `backup/eunora-push-before-cleanup-997dfd5` に退避。原寸PNGと未編集録画はファイルを削除せずgitignore対象へ変更し、未公開コミットからのみ追跡を外す。公開するのは実装、レポート、1×JPEGプレビュー、差分PNG、軽量比較/CFR動画。ギャラリーの画像リンクもプレビューを開く。元データはローカルに残り、撮影・再生成スクリプトも維持する。退避ブランチを `--all` でpushしないこと。

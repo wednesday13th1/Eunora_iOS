@@ -1,0 +1,11 @@
+{
+  "test": "testRecordNativePublicMotion",
+  "requestedAtUTC": "2026-12-31T01:06:07.960258+00:00",
+  "device": "B93434C8-FB3B-4E69-9B1D-7B23F7FDDBE8",
+  "output": "ios-public-motion-aligned.mp4",
+  "notes": "Recording readiness and XCTest wall times are approximate alignment evidence, not frame timing or FPS measurements.",
+  "readyAtUTC": "2026-12-31T01:06:08.329298+00:00",
+  "testEndAtUTC": "2026-12-31T01:07:34.189066+00:00",
+  "testResult": "Test Case '-[EunoraUITests.EunoraUITests testRecordNativePublicMotion]' passed (86.193 seconds).",
+  "finishedAtUTC": "2026-12-31T01:07:34.634504+00:00"
+}

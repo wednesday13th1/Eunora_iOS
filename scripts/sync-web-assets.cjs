@@ -46,6 +46,7 @@ const imported = [...src.matchAll(/import (\w+) from '\.\/imports\/([^']+)'/g)].
 const stub='const React=require("react"); const ArtIcon=()=>null; '+imported;
 const cats=run(stub+declaration('QUEST_CATS','const ALL_QUESTS')+'module.exports=QUEST_CATS;');
 const options=run(stub+declaration('AVATAR_OPTIONS','const NEXT_REWARDS')+'module.exports={avatar:AVATAR_OPTIONS,decor:CABIN_DECOR};');
+fs.writeFileSync(path.join(out,'next-rewards.json'),JSON.stringify(run(declaration('NEXT_REWARDS','// ── Anorexia information')+'module.exports=NEXT_REWARDS;').sort((a,b)=>a.cost-b.cost),null,2));
 const dests=run(stub+'function DestPic(){};'+declaration('DESTINATIONS','// ── Quest data')+'module.exports=DESTINATIONS;');
 const daily=fs.readFileSync(path.join(root,'src/dailyQuests.ts'),'utf8');
 const extras=run(daily.slice(daily.indexOf('export const EXTRA_QUESTS'),daily.indexOf('function hash')).replace('export const','const')+'module.exports=EXTRA_QUESTS;');

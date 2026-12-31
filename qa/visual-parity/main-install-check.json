@@ -1,0 +1,18 @@
+{
+  "checkedAtUTC": "2026-12-31T01:15:18.204736+00:00",
+  "device": "49643DA5-C42D-4AFB-861B-F57102204301",
+  "bundle": "pudding.inoue.Eunora",
+  "root": "NativeWebVoyage",
+  "phase": "2",
+  "legacyBundle": "devplaceholder.N1JM2UN4.Eunora-ios",
+  "legacyDataContainerUnchanged": true,
+  "launchArguments": [],
+  "launchResult": "pudding.inoue.Eunora: 9224",
+  "testPluginsIncluded": false,
+  "note": "Container UUID changed during update; the persistent store predates this update (creation and modification 2026-12-23). The separate legacy bundle container is unchanged. Item schema is unchanged. No uninstall/reset. Pre-update row count was not captured and authenticated data preservation is not certified; cross-bundle migration is not implemented.",
+  "storeBirthDateUTC": "2026-12-23T08:22:59.839697+00:00",
+  "storePredatesUpdate": true,
+  "dataContainerPathUnchanged": false,
+  "itemRowsObservedAfterInstall": 0,
+  "storeLastModifiedUTC": "2026-12-23T08:22:59.847732+00:00"
+}
